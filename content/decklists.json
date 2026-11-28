@@ -3495,7 +3495,7 @@
     "t": "Effect"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Gizmek Orochi, the Serpentron Sky Slasher",
     "t": "Effect"
    },
@@ -3538,22 +3538,17 @@
    },
    {
     "q": 3,
+    "n": "Necrovalley",
+    "t": "Field Spell"
+   },
+   {
+    "q": 3,
     "n": "Dimensional Fissure",
     "t": "Continuous Spell"
    },
    {
-    "q": 1,
-    "n": "Lightning Storm",
-    "t": "Normal Spell"
-   },
-   {
-    "q": 1,
-    "n": "Dark Ruler No More",
-    "t": "Normal Spell"
-   },
-   {
     "q": 2,
-    "n": "Gordian Slicer",
+    "n": "Lightning Storm",
     "t": "Normal Spell"
    }
   ],

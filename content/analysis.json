@@ -26,9 +26,9 @@
     "primite-blue-eyes",
     "horus-mitsurugi",
     "earthbound-resonator",
+    "gren-maju",
     "runick-typhoon",
     "swordsoul-tenyi",
-    "gren-maju",
     "lunalight",
     "synchron"
   ],
@@ -761,7 +761,7 @@
       "meta": 4.0,
       "diff": 6,
       "overall": 6.8,
-      "rank": 18,
+      "rank": 19,
       "tier": "B",
       "verdict": "A grinding control deck with deep interaction (tied for third-most) and the fewest true starters in the collection.",
       "edge": "Floor 8.0, with 17 interaction pieces and 2 Evenly Matched. It wins long games.",
@@ -876,7 +876,7 @@
       "meta": 5.0,
       "diff": 8,
       "overall": 6.83,
-      "rank": 17,
+      "rank": 18,
       "tier": "B",
       "verdict": "A floodgate control deck that wins by milling. It never bricks, and it now carries real board breakers.",
       "edge": "0% brick rate, and Inspector Boarder plus Dimensional Fissure lock out decks that use the Extra Deck or GY heavily.",
@@ -990,20 +990,20 @@
     },
     "gren-maju": {
       "cons": 7.0,
-      "ceil": 8.5,
+      "ceil": 9.0,
       "floor": 5.5,
-      "g1": 8.0,
-      "g2": 7.0,
+      "g1": 8.5,
+      "g2": 6.5,
       "res": 5.5,
       "int": 7.5,
       "meta": 5.0,
       "diff": 9,
-      "overall": 6.79,
-      "rank": 19,
+      "overall": 6.85,
+      "rank": 17,
       "tier": "B",
-      "verdict": "A floodgate lock with a scaling beater. Losing Necrovalley makes the lock thinner, but unnegatable Gordian Slicer gives it its best going-second turn yet.",
-      "edge": "Ceiling 8.5: Macro Cosmos, Dimensional Fissure and Boarder still shut out GY decks, and twelve breakers, two of which can't be negated, clear the way going second.",
-      "risk": "Nine floodgates instead of twelve, its locks still restrict its own cards, and Spell/Trap removal undoes them.",
+      "verdict": "A layered floodgate lock with a scaling beater. It's devastating when it locks, and it now has a real plan going second.",
+      "edge": "Ceiling 9.0: Macro Cosmos, Necrovalley and Boarder together lock out GY decks almost completely, and ten breakers clear the way going second.",
+      "risk": "Its floodgates still restrict its own cards, Lightning Storm is dead once they are up, and Spell/Trap removal undoes the lock.",
       "nat": [
         "Unlikely to top cut",
         "Floodgate decks get sided against, and the current top decks have answers."
@@ -1020,6 +1020,7 @@
         "starters": [
           "Inspector Boarder",
           "Macro Cosmos",
+          "Necrovalley",
           "Pot of Duality",
           "Pot of Desires",
           "Card of Demise",
@@ -1038,11 +1039,9 @@
           "Infinite Impermanence",
           "Solemn Judgment",
           "Solemn Strike",
-          "Lightning Storm",
-          "Gordian Slicer",
-          "Dark Ruler No More"
+          "Lightning Storm"
         ],
-        "breakerCount": 12
+        "breakerCount": 10
       }
     },
     "ryu-ge-mitsurugi": {
