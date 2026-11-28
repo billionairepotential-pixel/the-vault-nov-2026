@@ -1,6 +1,6 @@
 # The Vault
 
-A Yu-Gi-Oh! deck collection: 20 decks in six chapters. **November 2026 edition.**
+A Yu-Gi-Oh! deck collection: 21 decks in six chapters. **November 2026 edition.**
 Live site: https://billionairepotential-pixel.github.io/the-vault-nov-2026/
 
 The October 2026 edition stays online, unchanged, at https://billionairepotential-pixel.github.io/the-vault/

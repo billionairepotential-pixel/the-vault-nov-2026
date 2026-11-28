@@ -3495,7 +3495,7 @@
     "t": "Effect"
    },
    {
-    "q": 2,
+    "q": 3,
     "n": "Gizmek Orochi, the Serpentron Sky Slasher",
     "t": "Effect"
    },
@@ -3538,17 +3538,22 @@
    },
    {
     "q": 3,
-    "n": "Necrovalley",
-    "t": "Field Spell"
-   },
-   {
-    "q": 3,
     "n": "Dimensional Fissure",
     "t": "Continuous Spell"
    },
    {
-    "q": 2,
+    "q": 1,
     "n": "Lightning Storm",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Dark Ruler No More",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 2,
+    "n": "Gordian Slicer",
     "t": "Normal Spell"
    }
   ],
@@ -3654,6 +3659,191 @@
     "q": 1,
     "n": "Khaos Starsource Dragon",
     "t": "Fusion"
+   }
+  ]
+ },
+ "8-axis": {
+  "monsters": [
+   {
+    "q": 3,
+    "n": "Gizmek Orochi, the Serpentron Sky Slasher",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "Alpha, the Master of Beasts",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "Danger! Bigfoot!",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "Danger! Thunderbird!",
+    "t": "Effect"
+   },
+   {
+    "q": 2,
+    "n": "Gameciel, the Sea Turtle Kaiju",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Dogoran, the Mad Flame Kaiju",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Gadarla, the Mystery Dust Kaiju",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "Imsety, Glory of Horus",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Hapi, Guidance of Horus",
+    "t": "Effect"
+   },
+   {
+    "q": 2,
+    "n": "Kashtira Fenrir",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "Effect Veiler",
+    "t": "Tuner"
+   }
+  ],
+  "spells": [
+   {
+    "q": 1,
+    "n": "King's Sarcophagus",
+    "t": "Continuous Spell"
+   },
+   {
+    "q": 2,
+    "n": "Pressured Planet Wraitsoth",
+    "t": "Field Spell"
+   },
+   {
+    "q": 2,
+    "n": "Trade-In",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Allure of Darkness",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 2,
+    "n": "Interrupted Kaiju Slumber",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 2,
+    "n": "Lightning Storm",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 2,
+    "n": "Raigeki",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Harpie's Feather Duster",
+    "t": "Normal Spell"
+   }
+  ],
+  "traps": [
+   {
+    "q": 2,
+    "n": "Evenly Matched",
+    "t": "Normal Trap"
+   }
+  ],
+  "extra": [
+   {
+    "q": 1,
+    "n": "Number 97: Draglubion",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Number 100: Numeron Dragon",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Number 38: Hope Harbinger Dragon Titanic Galaxy",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Number 62: Galaxy-Eyes Prime Photon Dragon",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Dingirsu, the Orcust of the Evening Star",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Divine Arsenal AA-ZEUS - Sky Thunder",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Garunix Eternity, Hyang of the Fire Kings",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Number 68: Sanaphond the Sky Prison",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Number 23: Lancelot, Dark Knight of the Underworld",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "The Zombie Vampire",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Black Luster Soldier - Soldier of Chaos",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "S:P Little Knight",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Knightmare Unicorn",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Number 90: Galaxy-Eyes Photon Lord",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "I:P Masquerena",
+    "t": "Link"
    }
   ]
  }

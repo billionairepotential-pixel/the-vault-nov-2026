@@ -19,15 +19,16 @@
     "spright",
     "radiant-typhoon",
     "dinomorphia-ryzeal",
+    "8-axis",
     "blackwing-angelechy",
     "ryu-ge-mitsurugi",
     "ignister",
     "primite-blue-eyes",
     "horus-mitsurugi",
     "earthbound-resonator",
-    "gren-maju",
     "runick-typhoon",
     "swordsoul-tenyi",
+    "gren-maju",
     "lunalight",
     "synchron"
   ],
@@ -523,7 +524,7 @@
       "meta": 5.5,
       "diff": 7,
       "overall": 6.91,
-      "rank": 14,
+      "rank": 15,
       "tier": "B",
       "verdict": "A grinding deck: GY recursion plus Ritual board wipes, now with a searchable Mitsurugi negate and two Ghost Ogre.",
       "edge": "Horus recursion is hard to remove for good, and interaction goes from 11 to 14 pieces (94.0% to see one in 6 cards).",
@@ -582,7 +583,7 @@
       "meta": 4.5,
       "diff": 8,
       "overall": 6.87,
-      "rank": 15,
+      "rank": 16,
       "tier": "B",
       "verdict": "A Red Dragon Archfiend Synchro grind deck with a separate Horus engine as insurance.",
       "edge": "Ceiling 8.5, and the Horus half builds a board even if the Resonator chain is stopped. Two Red Dragon Archfiend's Chains add a searchable multi-monster negate for going second.",
@@ -643,7 +644,7 @@
       "meta": 4.5,
       "diff": 7,
       "overall": 6.96,
-      "rank": 12,
+      "rank": 13,
       "tier": "B",
       "verdict": "A fast Cyberse Link combo with many one-card starters and a strong hand-trap suite.",
       "edge": "18 starters (96.0%) and 13 interaction pieces, plus five going-second breakers: Ra - Sphere Mode, two Dark Ruler No More and two Nibiru.",
@@ -702,7 +703,7 @@
       "meta": 7.0,
       "diff": 7,
       "overall": 7.01,
-      "rank": 10,
+      "rank": 11,
       "tier": "B",
       "verdict": "A Blackwing Synchro swarm with Angelechy as a parallel value engine. It's explosive going first.",
       "edge": "Ceiling 8.5, and it shares the Angelechy engine that won YCS Orlando.",
@@ -818,7 +819,7 @@
       "meta": 4.5,
       "diff": 6,
       "overall": 6.95,
-      "rank": 13,
+      "rank": 14,
       "tier": "B",
       "verdict": "A classic Blue-Eyes control deck with two engines that reach the same double-negate board.",
       "edge": "Strong going first (Spirit Dragon, Ultimate Spirit Dragon, Stardust Sifr) with 17 starters, including three Blue Abyss.",
@@ -989,20 +990,20 @@
     },
     "gren-maju": {
       "cons": 7.0,
-      "ceil": 9.0,
+      "ceil": 8.5,
       "floor": 5.5,
-      "g1": 8.5,
-      "g2": 6.5,
+      "g1": 8.0,
+      "g2": 7.0,
       "res": 5.5,
       "int": 7.5,
       "meta": 5.0,
       "diff": 9,
-      "overall": 6.85,
-      "rank": 16,
+      "overall": 6.79,
+      "rank": 19,
       "tier": "B",
-      "verdict": "A layered floodgate lock with a scaling beater. It's devastating when it locks, and it now has a real plan going second.",
-      "edge": "Ceiling 9.0: Macro Cosmos, Necrovalley and Boarder together lock out GY decks almost completely, and ten breakers clear the way going second.",
-      "risk": "Its floodgates still restrict its own cards, Lightning Storm is dead once they are up, and Spell/Trap removal undoes the lock.",
+      "verdict": "A floodgate lock with a scaling beater. Losing Necrovalley makes the lock thinner, but unnegatable Gordian Slicer gives it its best going-second turn yet.",
+      "edge": "Ceiling 8.5: Macro Cosmos, Dimensional Fissure and Boarder still shut out GY decks, and twelve breakers, two of which can't be negated, clear the way going second.",
+      "risk": "Nine floodgates instead of twelve, its locks still restrict its own cards, and Spell/Trap removal undoes them.",
       "nat": [
         "Unlikely to top cut",
         "Floodgate decks get sided against, and the current top decks have answers."
@@ -1019,7 +1020,6 @@
         "starters": [
           "Inspector Boarder",
           "Macro Cosmos",
-          "Necrovalley",
           "Pot of Duality",
           "Pot of Desires",
           "Card of Demise",
@@ -1038,9 +1038,11 @@
           "Infinite Impermanence",
           "Solemn Judgment",
           "Solemn Strike",
-          "Lightning Storm"
+          "Lightning Storm",
+          "Gordian Slicer",
+          "Dark Ruler No More"
         ],
-        "breakerCount": 10
+        "breakerCount": 12
       }
     },
     "ryu-ge-mitsurugi": {
@@ -1054,7 +1056,7 @@
       "meta": 5.0,
       "diff": 8,
       "overall": 6.98,
-      "rank": 11,
+      "rank": 12,
       "tier": "B",
       "verdict": "A Level 10 Pendulum control deck plus a Mitsurugi Ritual engine, closing with Xyz and Link Monsters. A Kaiju package now gives it real answers going second.",
       "edge": "Ceiling 8.5. Four going-second breakers (Kaiju Slumber, Dogoran, Gameciel, Nibiru) and 12 interaction pieces, with Magatama Set for the opponent's turn.",
@@ -1118,7 +1120,7 @@
       "meta": 3.5,
       "diff": 7,
       "overall": 6.39,
-      "rank": 20,
+      "rank": 21,
       "tier": "C",
       "verdict": "A Synchron toolbox. It's flexible and consistent, but its ceiling is low and many of its effects lock it into Synchros.",
       "edge": "15 starters plus three Junk Converter that turn any Tuner into Junk Synchron, and now five going-second breakers with two Forbidden Droplet.",
@@ -1177,7 +1179,7 @@
       "meta": 3.8,
       "diff": 7,
       "overall": 6.79,
-      "rank": 19,
+      "rank": 20,
       "tier": "B",
       "verdict": "The Lunalight Fusion engine at full ratios, going straight to Liger Dancer through Kaleido Chick, now with a real going-second package.",
       "edge": "14 one-card starters plus Pot of Prosperity, Serenade Dance lines with no Extra Deck lock, and up to three Liger Dancers that wipe every Special Summoned monster.",
@@ -1225,7 +1227,63 @@
         ],
         "breakerCount": 3
       }
+    },
+    "8-axis": {
+      "cons": 7.5,
+      "ceil": 8.5,
+      "floor": 6.5,
+      "g1": 6.0,
+      "g2": 9.0,
+      "res": 6.0,
+      "int": 7.5,
+      "meta": 5.5,
+      "diff": 6,
+      "overall": 7.11,
+      "rank": 10,
+      "tier": "B",
+      "verdict": "A dedicated going-second deck: clear the board with one-sided breakers, then two free Level 8s make a 9,000 ATK Numeron. Going first it has much less to offer.",
+      "edge": "Going second 9.0: thirteen breakers, including four Kaiju that Tribute past protection, and any two Level 8s are lethal through Draglubion into Numeron.",
+      "risk": "Going first it ends on one Rank 8 negate and Kashtira Fenrir, and Draglubion's lock means one negation on Numeron can end the turn.",
+      "nat": [
+        "Unlikely to top cut",
+        "A one-dimensional going-second plan struggles over nine rounds, especially against Angelechy."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Wins any game it goes second against monster-heavy boards."
+      ],
+      "loc": [
+        "Can win",
+        "Most locals boards can't stop Kaiju Tributes, Raigeki and a 9,000 ATK attack."
+      ],
+      "roles": {
+        "starters": [
+          "Imsety, Glory of Horus",
+          "King's Sarcophagus",
+          "Kashtira Fenrir",
+          "Pressured Planet Wraitsoth"
+        ],
+        "pieces": [
+          "Gizmek Orochi, the Serpentron Sky Slasher",
+          "Alpha, the Master of Beasts",
+          "Danger! Bigfoot!",
+          "Danger! Thunderbird!",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Dogoran, the Mad Flame Kaiju",
+          "Gadarla, the Mystery Dust Kaiju",
+          "Hapi, Guidance of Horus"
+        ],
+        "interaction": [
+          "Effect Veiler",
+          "Interrupted Kaiju Slumber",
+          "Lightning Storm",
+          "Raigeki",
+          "Harpie's Feather Duster",
+          "Evenly Matched"
+        ],
+        "breakerCount": 13
+      }
     }
   },
-  "asOf": "2026-11-17"
+  "asOf": "2026-11-27"
 }

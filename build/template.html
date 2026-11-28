@@ -816,7 +816,7 @@
   <section id="page-home">
     <div class="hero">
       <span class="hero-eyebrow">A Yu-Gi-Oh! deck collection</span>
-      <h1>Twenty decks.<br>Six reasons to <em>build</em> them.</h1>
+      <h1>Twenty-one decks.<br>Six reasons to <em>build</em> them.</h1>
       <p class="lede">Every deck in this collection earns its place for a different reason — a summoning method showcased, a playstyle chased, or a childhood archetype finally done right. This is the record of all of it.</p>
       <div class="hero-stats" id="heroStats"></div>
     </div>
@@ -825,7 +825,7 @@
     <div class="teaser">
       <div>
         <span class="eyebrow">Collection report · November 2026</span>
-        <h2>How the twenty decks rank</h2>
+        <h2>How the twenty-one decks rank</h2>
         <p>Every deck scored on one shared scale: consistency, ceiling, floor, both sides of the die roll, resilience, interaction and fit in the current format. Opening-hand odds are calculated exactly from each decklist.</p>
         <button class="ydk-link" type="button" data-nav="analysis">Read the full analysis</button>
       </div>
@@ -865,7 +865,7 @@
       <button class="back-link" data-nav="home">&larr;&nbsp; All collections</button>
       <span class="chapter-no">Collection report</span>
       <h2>Deck analysis</h2>
-      <p>All twenty decks, scored on one shared 1–10 scale, ranked, and placed against the current TCG format, with predictions for nationals, regionals and locals.</p>
+      <p>All twenty-one decks, scored on one shared 1–10 scale, ranked, and placed against the current TCG format, with predictions for nationals, regionals and locals.</p>
       <div class="an-asof" id="anAsOf"></div>
     </div>
     <div id="analysisMount"></div>
@@ -1367,7 +1367,7 @@ function asset(path){
     function listNames(arr){ return arr.length < 2 ? arr.map(nm).join("") : arr.slice(0, -1).map(nm).join(", ") + " and " + nm(arr[arr.length - 1]); }
     var INS = [
       [avgBrick.toFixed(1) + "%", "Bricking isn't the problem",
-       "The average brick rate across all 20 decks is " + avgBrick.toFixed(1) + "%, and " + avgStart.toFixed(0) + "% of 5-card hands hold a one-card starter. The ranking is decided by interaction and the going-second plan, not by whether a deck can open."],
+       "The average brick rate across all " + A.rank.length + " decks is " + avgBrick.toFixed(1) + "%, and " + avgStart.toFixed(0) + "% of 5-card hands hold a one-card starter. The ranking is decided by interaction and the going-second plan, not by whether a deck can open."],
       noBreak.length
       ? [String(noBreak.length), "Decks with no going-second breaker",
          listNames(noBreak) + " have no Nibiru, Evenly Matched, Super Polymerization or similar card. Each loses ground when it loses the die roll; one or two breakers from the side deck would help the most."]
@@ -1380,7 +1380,7 @@ function asset(path){
       [String(hard.length), "Hardest decks to pilot",
        listNames(hard) + " are rated 9 out of 10 for difficulty. Their ratings assume clean sequencing, so practice pays off more with these decks than with any others here."],
       [String(copies("Ash Blossom & Joyous Spring")), "Ash Blossoms in the collection",
-       "Keeping all 20 decks built at once takes " + copies("Ash Blossom & Joyous Spring") + " Ash Blossom, " + copies("Infinite Impermanence") + " Infinite Impermanence, " + copies("Super Polymerization") + " Super Polymerization and " + copies("Effect Veiler") + " Effect Veiler. The overlap is useful to know when trading or sleeving."]
+       "Keeping all " + A.rank.length + " decks built at once takes " + copies("Ash Blossom & Joyous Spring") + " Ash Blossom, " + copies("Infinite Impermanence") + " Infinite Impermanence, " + copies("Super Polymerization") + " Super Polymerization and " + copies("Effect Veiler") + " Effect Veiler. The overlap is useful to know when trading or sleeving."]
     ];
     var s3 = el("section", {class: "an-section"});
     s3.appendChild(text("h3", null, "Insights"));
@@ -1406,7 +1406,7 @@ function asset(path){
       "<li>Forbidden: Elfnote Tinia, Magicians' Souls, Pharaonic Advent, Azamina Ilia Silvia, Albion the Branded Dragon, Red-Eyes Dark Dragoon, Called by the Grave, Ame no Habakiri no Mitsurugi and others.</li>" +
       "<li>Limited: Droll &amp; Lock Bird, Branded Opening, Branded in High Spirits, Gustav Max. Semi-Limited: Sky Striker Mobilize - Engage!</li>" +
       "<li>Angelechy came through untouched, and it has been the most successful engine since. Regional top cuts in early November are led by Ars Magna (Elfnote and Power Patron Artmage) and Angelechy.</li>" +
-      "<li>All 20 November decklists comply with this list. No new list has been announced since.</li>" +
+      "<li>All " + A.rank.length + " November decklists comply with this list. No new list has been announced since.</li>" +
       "</ul></div>" +
       '<div class="src">Sources: <a href="https://ygoprodeck.com/tournament/ycs-orlando-5264" target="_blank" rel="noopener">YGOPRODeck — YCS Orlando</a> · ' +
       '<a href="https://ygoprodeck.com/tournament/ycs-houston-5185" target="_blank" rel="noopener">YGOPRODeck — YCS Houston</a> · ' +
@@ -1471,7 +1471,7 @@ function asset(path){
     m.innerHTML =
       "<p><strong>Opening-hand odds are calculated exactly, not simulated.</strong> Each Main Deck card is sorted into one role: a <em>starter</em> begins the main line by itself, an <em>engine piece</em> needs one more engine card, and <em>interaction</em> works on the opponent's turn. A hand is playable with one starter or two engine pieces, and a <em>brick</em> is any hand that isn't. Probabilities come from the hypergeometric distribution over every possible hand, and a 200,000-hand simulation matched them to within 0.1%. The cards counted for each deck are listed under its breakdown.</p>" +
       "<p><strong>Ratings are judgments on one shared scale,</strong> informed by those odds, each deck's reference guide (strengths, weaknesses, matchups, locks and dead text), the collection AI reports, and the current format. The overall score is a weighted average: consistency " + Math.round(w.cons * 100) + "%, going first " + Math.round(w.g1 * 100) + "%, going second " + Math.round(w.g2 * 100) + "%, ceiling " + Math.round(w.ceil * 100) + "%, floor " + Math.round(w.floor * 100) + "%, meta fit " + Math.round(w.meta * 100) + "%, resilience " + Math.round(w.res * 100) + "% and interaction " + Math.round(w.int * 100) + "%. Difficulty is shown for information only and doesn't count.</p>" +
-      "<p><strong>Why these numbers differ from the collection AI reports.</strong> Each report scored its decks against the other decks in the same collection, so an 8.6 in one report and an 8.2 in another aren't on the same scale. Some reports were also written against earlier decklists. Their brick rates range from 1% (a simulation) to 16% (estimates). Here all 20 decks use the same rules and the current lists, so a score means the same thing across collections. The reports' win-rate figures were estimates, so they aren't repeated here.</p>" +
+      "<p><strong>Why these numbers differ from the collection AI reports.</strong> Each report scored its decks against the other decks in the same collection, so an 8.6 in one report and an 8.2 in another aren't on the same scale. Some reports were also written against earlier decklists. Their brick rates range from 1% (a simulation) to 16% (estimates). Here all 21 decks use the same rules and the current lists, so a score means the same thing across collections. The reports' win-rate figures were estimates, so they aren't repeated here.</p>" +
       "<p><strong>November 2026 update.</strong> Every deck changed for November. All odds were recalculated from the new lists, role lists and breaker counts were updated card by card, and ratings were revised only where a change moved them (most often interaction and going second, as decks swapped weak cards for hand traps and breakers).</p>" +
       "<p><strong>Predictions</strong> assume an experienced pilot and the field described above. They aren't guarantees: pairings, side decking and the next few weeks of results will move them.</p>";
     s6.appendChild(m); mount.appendChild(s6);
@@ -1796,7 +1796,7 @@ function asset(path){
       b.appendChild(sw);
       var a = ANALYSIS.decks[slug];
       b.appendChild(el("div", {class: "s-panel"}, [el("p", {class: "s-text dim", html:
-        "Collection ranking: <strong>#" + a.rank + "</strong> of 20 · overall <strong>" + a.overall.toFixed(2) + "</strong> · " + esc(a.verdict)})]));
+        "Collection ranking: <strong>#" + a.rank + "</strong> of " + ANALYSIS.rank.length + " · overall <strong>" + a.overall.toFixed(2) + "</strong> · " + esc(a.verdict)})]));
     }});
     S.push({k: "The decklist", t: "40 Main · 15 Extra", f: function(b){
       var fin = el("div", {class: "final"});

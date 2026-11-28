@@ -297,7 +297,7 @@
       "no": "Chapter VI",
       "title": "Nostalgic Fun Pt. 3",
       "family": "Nostalgic Fun — archetypes I love, rebuilt to hold up today.",
-      "intro": "Two decks that each define a format in their own way — a Level 2 toolbox engine and a floodgate control shell built around one enormous beater.",
+      "intro": "Three decks that each define a format in their own way — a Level 2 toolbox engine, a floodgate control shell built around one enormous beater, and a going-second Rank 8 OTK.",
       "decks": [
         {
           "slug": "spright",
@@ -315,15 +315,28 @@
         {
           "slug": "gren-maju",
           "name": "Gren Maju Da Eiza",
-          "tagline": "A floodgate control shell stacking Macro Cosmos, Necrovalley, Dimensional Fissure and Inspector Boarder, closing games with a Gren Maju Da Eiza whose attack grows with every banished card.",
+          "tagline": "A floodgate control shell stacking Macro Cosmos, Dimensional Fissure and Inspector Boarder, with unnegatable Gordian Slicer going second and a Gren Maju Da Eiza whose attack grows with every banished card.",
           "keyCards": [
             "Pot of Duality",
             "Inspector Boarder",
-            "Necrovalley",
+            "Dimensional Fissure",
             "Macro Cosmos",
             "Solemn Judgment"
           ],
-          "updated": "2026-11-17"
+          "updated": "2026-11-27"
+        },
+        {
+          "slug": "8-axis",
+          "name": "8 Axis",
+          "tagline": "A going-second Rank 8 OTK: twenty Level 8s that Summon themselves, one-sided breakers to clear the way, and Number 97: Draglubion into a 9,000 ATK Numeron Dragon, with a Horus and Kashtira splash for going first.",
+          "keyCards": [
+            "Gameciel, the Sea Turtle Kaiju",
+            "Dogoran, the Mad Flame Kaiju",
+            "Raigeki",
+            "Gizmek Orochi, the Serpentron Sky Slasher",
+            "Imsety, Glory of Horus"
+          ],
+          "updated": "2026-11-27"
         }
       ]
     }

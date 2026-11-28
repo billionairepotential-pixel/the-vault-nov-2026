@@ -150,5 +150,53 @@
   "72578374": {
     "name": "Khaos Starsource Dragon",
     "type": "Fusion"
+  },
+  "73304257": {
+    "name": "Alpha, the Master of Beasts",
+    "type": "Effect"
+  },
+  "43316238": {
+    "name": "Danger! Bigfoot!",
+    "type": "Effect"
+  },
+  "90807199": {
+    "name": "Danger! Thunderbird!",
+    "type": "Effect"
+  },
+  "36956512": {
+    "name": "Gadarla, the Mystery Dust Kaiju",
+    "type": "Effect"
+  },
+  "38120068": {
+    "name": "Trade-In",
+    "type": "Normal Spell"
+  },
+  "1475311": {
+    "name": "Allure of Darkness",
+    "type": "Normal Spell"
+  },
+  "18144506": {
+    "name": "Harpie's Feather Duster",
+    "type": "Normal Spell"
+  },
+  "31801517": {
+    "name": "Number 62: Galaxy-Eyes Prime Photon Dragon",
+    "type": "Xyz"
+  },
+  "64182380": {
+    "name": "Garunix Eternity, Hyang of the Fire Kings",
+    "type": "Xyz"
+  },
+  "23085002": {
+    "name": "Number 68: Sanaphond the Sky Prison",
+    "type": "Xyz"
+  },
+  "66547759": {
+    "name": "Number 23: Lancelot, Dark Knight of the Underworld",
+    "type": "Xyz"
+  },
+  "73082255": {
+    "name": "The Zombie Vampire",
+    "type": "Xyz"
   }
 }
