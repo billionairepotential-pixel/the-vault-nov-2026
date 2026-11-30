@@ -878,9 +878,9 @@
       "overall": 6.83,
       "rank": 18,
       "tier": "B",
-      "verdict": "A floodgate control deck that wins by milling. It never bricks, and it now carries real board breakers.",
+      "verdict": "A floodgate control deck that wins by milling. It never bricks, and it carries Spell/Trap breakers, but no mass monster removal.",
       "edge": "0% brick rate, and Inspector Boarder plus Dimensional Fissure lock out decks that use the Extra Deck or GY heavily.",
-      "risk": "Inspector Boarder limits your own Runick Fusions too, and opponents who play around Boarder's count or bring backrow removal beat it.",
+      "risk": "Inspector Boarder limits your own Runick Fusions too, Harpie's Feather Duster is its only mass removal (Spell/Trap only), and opponents who play around Boarder's count or bring backrow removal beat it.",
       "nat": [
         "Unlikely to top cut",
         "Floodgate decks get sided against heavily over a long event, even with the new going-second package."
@@ -899,8 +899,7 @@
           "Runick Tip",
           "Inspector Boarder",
           "Dimensional Fissure",
-          "Pot of Desires",
-          "Pot of Duality"
+          "Pot of Desires"
         ],
         "pieces": [
           "Runick Freezing Curses",
@@ -923,10 +922,9 @@
           "Runick Destruction",
           "Mystical Space Typhoon",
           "Forbidden Droplet",
-          "Harpie's Feather Duster",
-          "Lightning Storm"
+          "Harpie's Feather Duster"
         ],
-        "breakerCount": 4
+        "breakerCount": 3
       }
     },
     "metalmorph-fiendsmith": {
@@ -1284,5 +1282,5 @@
       }
     }
   },
-  "asOf": "2026-11-27"
+  "asOf": "2026-11-30"
 }

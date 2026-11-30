@@ -150,7 +150,7 @@
     },
     {
       "slug": "runick-typhoon",
-      "summary": "The biggest swing in going second: Card Scanner and Fonix (which its own Inspector Boarder restricted) are cut for two Mystical Space Typhoon, two Forbidden Droplet, Harpie's Feather Duster and Lightning Storm.",
+      "summary": "The biggest swing in going second: Card Scanner and Fonix (which its own Inspector Boarder restricted) are cut for two Mystical Space Typhoon, two Forbidden Droplet and Harpie's Feather Duster. One Day of Peace becomes a second Runick Dispelling and Pot of Duality a third Pot of Desires.",
       "in": [
         [
           "Mystical Space Typhoon",
@@ -165,7 +165,11 @@
           1
         ],
         [
-          "Lightning Storm",
+          "Runick Dispelling",
+          1
+        ],
+        [
+          "Pot of Desires",
           1
         ],
         [
@@ -184,6 +188,10 @@
         ],
         [
           "One Day of Peace",
+          1
+        ],
+        [
+          "Pot of Duality",
           1
         ],
         [
