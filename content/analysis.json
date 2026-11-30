@@ -866,13 +866,13 @@
       }
     },
     "runick-typhoon": {
-      "cons": 7.5,
+      "cons": 8.0,
       "ceil": 7.0,
       "floor": 6.5,
       "g1": 8.0,
       "g2": 5.5,
       "res": 7.0,
-      "int": 7.5,
+      "int": 8.0,
       "meta": 5.0,
       "diff": 8,
       "overall": 6.76,
