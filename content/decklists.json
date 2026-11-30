@@ -1516,11 +1516,6 @@
     "t": "Effect"
    },
    {
-    "q": 3,
-    "n": "Incredible Ecclesia, the Virtuous",
-    "t": "Tuner"
-   },
-   {
     "q": 1,
     "n": "Bystial Druiswurm",
     "t": "Effect"
@@ -1541,12 +1536,12 @@
     "t": "Effect"
    },
    {
-    "q": 2,
+    "q": 1,
     "n": "Tenyi Spirit - Suruya",
     "t": "Tuner"
    },
    {
-    "q": 2,
+    "q": 1,
     "n": "Ghost Ogre & Snow Rabbit",
     "t": "Tuner"
    },
@@ -1558,6 +1553,16 @@
    {
     "q": 1,
     "n": "Nibiru, the Primal Being",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Water Enchantress of the Temple",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Wandering Gryphon Rider",
     "t": "Effect"
    }
   ],
@@ -1573,9 +1578,14 @@
     "t": "Normal Spell"
    },
    {
-    "q": 1,
-    "n": "Pot of Prosperity",
+    "q": 3,
+    "n": "Rite of Aramesir",
     "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Fateful Adventure",
+    "t": "Continuous Spell"
    }
   ],
   "traps": [

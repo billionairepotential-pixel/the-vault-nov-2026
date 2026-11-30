@@ -198,5 +198,21 @@
   "73082255": {
     "name": "The Zombie Vampire",
     "type": "Xyz"
+  },
+  "3285551": {
+    "name": "Rite of Aramesir",
+    "type": "Normal Spell"
+  },
+  "39568067": {
+    "name": "Fateful Adventure",
+    "type": "Continuous Spell"
+  },
+  "30680659": {
+    "name": "Water Enchantress of the Temple",
+    "type": "Effect"
+  },
+  "2563463": {
+    "name": "Wandering Gryphon Rider",
+    "type": "Effect"
   }
 }

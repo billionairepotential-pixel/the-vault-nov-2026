@@ -133,7 +133,7 @@
           "slug": "swordsoul-tenyi",
           "name": "Swordsoul Tenyi",
           "style": "Tempo Control: Going Second",
-          "tagline": "A Wyrm Synchro shell built on Swordsoul Tokens and the Tenyi non-Effect sub-engine, running one of the heaviest going-second suites in the collection.",
+          "tagline": "A Wyrm Synchro shell built on Swordsoul Tokens and the Tenyi non-Effect sub-engine, with an Adventurer engine for extra starters and one of the heaviest going-second suites in the collection.",
           "keyCards": [
             "Swordsoul of Mo Ye",
             "Swordsoul Strategist Longyuan",
@@ -141,7 +141,7 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-17"
+          "updated": "2026-11-30"
         }
       ]
     },
