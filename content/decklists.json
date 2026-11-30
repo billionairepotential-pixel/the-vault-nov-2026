@@ -599,7 +599,7 @@
     "t": "Quick-Play Spell"
    },
    {
-    "q": 1,
+    "q": 2,
     "n": "Runick Dispelling",
     "t": "Quick-Play Spell"
    },
@@ -664,13 +664,8 @@
     "t": "Normal Spell"
    },
    {
-    "q": 2,
+    "q": 3,
     "n": "Pot of Desires",
-    "t": "Normal Spell"
-   },
-   {
-    "q": 1,
-    "n": "Pot of Duality",
     "t": "Normal Spell"
    },
    {
@@ -686,11 +681,6 @@
    {
     "q": 1,
     "n": "Harpie's Feather Duster",
-    "t": "Normal Spell"
-   },
-   {
-    "q": 1,
-    "n": "Lightning Storm",
     "t": "Normal Spell"
    }
   ],
