@@ -771,8 +771,8 @@
         "The low ceiling can't keep up with current Tier 1 boards."
       ],
       "reg": [
-        "Top 64 possible",
-        "Hand-trap density steals rounds against combo decks."
+        "Top 32 possible",
+        "11 one-card starters and 17 interaction pieces mean it rarely bricks or gets run over across a long Swiss day."
       ],
       "loc": [
         "Top 8 regular",
