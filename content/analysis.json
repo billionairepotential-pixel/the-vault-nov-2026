@@ -514,21 +514,21 @@
       }
     },
     "horus-mitsurugi": {
-      "cons": 7.0,
+      "cons": 7.5,
       "ceil": 8.0,
       "floor": 6.0,
-      "g1": 7.0,
-      "g2": 7.0,
+      "g1": 7.5,
+      "g2": 6.0,
       "res": 7.5,
-      "int": 7.5,
+      "int": 7.0,
       "meta": 5.5,
       "diff": 7,
-      "overall": 6.91,
+      "overall": 6.89,
       "rank": 16,
       "tier": "B",
-      "verdict": "A grinding deck: GY recursion plus Ritual board wipes, now with a searchable Mitsurugi negate and two Ghost Ogre.",
-      "edge": "Horus recursion is hard to remove for good, and interaction goes from 11 to 14 pieces (94.0% to see one in 6 cards).",
-      "risk": "Rituals can be hit by Ash at several points, Terraforming is gone so Walls is harder to find, and several Extra Deck effects are dead text.",
+      "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line that ends on an untargetable negate.",
+      "edge": "Horus recursion is hard to remove for good, Fiendsmith adds three one-card starters (16 in all, 0.5% brick rate), and Desirae gives a going-first negate.",
+      "risk": "Super Polymerization and Nibiru are gone, so it has no main-deck board breaker (0% to hold one going second), interaction drops to 10 pieces, and Ash can hit both the Rituals and the Fiendsmith line.",
       "nat": [
         "Unlikely to top cut",
         "Horus and Mitsurugi pieces appeared in YCS Houston's Light and Darkness Ritual decks, but the Oct 19 list hit that shell. This standalone build lacks its power."
@@ -547,7 +547,9 @@
           "King's Sarcophagus",
           "Walls of the Imperial Tomb",
           "Ragged Records of Rites",
-          "Pre-Preparation of Rites"
+          "Pre-Preparation of Rites",
+          "Fiendsmith Engraver",
+          "Fiendsmith's Tract"
         ],
         "pieces": [
           "Hapi, Guidance of Horus",
@@ -558,18 +560,18 @@
           "Mitsurugi no Mikoto, Kusanagi",
           "Mitsurugi Mirror",
           "Mitsurugi Ritual",
-          "Mitsurugi Prayers"
+          "Mitsurugi Prayers",
+          "Lacrima the Crimson Tears",
+          "Fabled Lurrie"
         ],
         "interaction": [
           "Ash Blossom & Joyous Spring",
           "Droll & Lock Bird",
-          "Nibiru, the Primal Being",
-          "Super Polymerization",
           "Infinite Impermanence",
           "Ghost Ogre & Snow Rabbit",
-          "Mitsurugi Great Purification"
+          "Effect Veiler"
         ],
-        "breakerCount": 4
+        "breakerCount": 0
       }
     },
     "earthbound-resonator": {

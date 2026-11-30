@@ -214,5 +214,37 @@
   "2563463": {
     "name": "Wandering Gryphon Rider",
     "type": "Effect"
+  },
+  "60764609": {
+    "name": "Fiendsmith Engraver",
+    "type": "Effect"
+  },
+  "28803166": {
+    "name": "Lacrima the Crimson Tears",
+    "type": "Effect"
+  },
+  "97651498": {
+    "name": "Fabled Lurrie",
+    "type": "Effect"
+  },
+  "98567237": {
+    "name": "Fiendsmith's Tract",
+    "type": "Normal Spell"
+  },
+  "2463794": {
+    "name": "Fiendsmith's Requiem",
+    "type": "Link"
+  },
+  "46640168": {
+    "name": "Fiendsmith's Lacrima",
+    "type": "Fusion"
+  },
+  "49867899": {
+    "name": "Fiendsmith's Sequence",
+    "type": "Link"
+  },
+  "82135803": {
+    "name": "Fiendsmith's Desirae",
+    "type": "Fusion"
   }
 }

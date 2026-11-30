@@ -238,11 +238,6 @@
    },
    {
     "q": 1,
-    "n": "Nibiru, the Primal Being",
-    "t": "Effect"
-   },
-   {
-    "q": 1,
     "n": "Hapi, Guidance of Horus",
     "t": "Effect"
    },
@@ -250,11 +245,31 @@
     "q": 2,
     "n": "Ghost Ogre & Snow Rabbit",
     "t": "Tuner"
+   },
+   {
+    "q": 2,
+    "n": "Fiendsmith Engraver",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Lacrima the Crimson Tears",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Fabled Lurrie",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Effect Veiler",
+    "t": "Tuner"
    }
   ],
   "spells": [
    {
-    "q": 3,
+    "q": 2,
     "n": "Walls of the Imperial Tomb",
     "t": "Field Spell"
    },
@@ -289,20 +304,15 @@
     "t": "Normal Spell"
    },
    {
-    "q": 3,
-    "n": "Super Polymerization",
-    "t": "Quick-Play Spell"
+    "q": 1,
+    "n": "Fiendsmith's Tract",
+    "t": "Normal Spell"
    }
   ],
   "traps": [
    {
     "q": 3,
     "n": "Infinite Impermanence",
-    "t": "Normal Trap"
-   },
-   {
-    "q": 1,
-    "n": "Mitsurugi Great Purification",
     "t": "Normal Trap"
    }
   ],
@@ -325,11 +335,6 @@
    {
     "q": 1,
     "n": "Number 77: The Seven Sins",
-    "t": "Xyz"
-   },
-   {
-    "q": 1,
-    "n": "Number 90: Galaxy-Eyes Photon Lord",
     "t": "Xyz"
    },
    {
@@ -359,28 +364,33 @@
    },
    {
     "q": 1,
-    "n": "I:P Masquerena",
+    "n": "Fiendsmith's Requiem",
     "t": "Link"
    },
    {
     "q": 1,
-    "n": "Garura, Wings of Resonant Life",
+    "n": "Fiendsmith's Lacrima",
     "t": "Fusion"
    },
    {
     "q": 1,
-    "n": "Mudragon of the Swamp",
+    "n": "Fiendsmith's Sequence",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Fiendsmith's Desirae",
     "t": "Fusion"
    },
    {
     "q": 1,
-    "n": "Starving Venom Fusion Dragon",
-    "t": "Fusion"
+    "n": "Chaos Angel",
+    "t": "Synchro"
    },
    {
     "q": 1,
-    "n": "Favorite HERO Flame Wingman",
-    "t": "Fusion"
+    "n": "Garunix Eternity, Hyang of the Fire Kings",
+    "t": "Xyz"
    }
   ]
  },

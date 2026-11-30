@@ -4,9 +4,9 @@
   "fromUrl": "https://billionairepotential-pixel.github.io/the-vault/",
   "assessment": [
     "November was an interaction pass, not a rebuild, for most of the collection. Every one of the 20 decks changed, but most swaps trade greedy cards (Pot of Desires and Prosperity, Card Scanner, Upstart Goblin) and Ghost Belle for hand traps and board breakers. The real rebuilds were Synchron, Runick, Gren Maju, Lunalight and Ryu-Ge Mitsurugi, and on November 17 Metalmorph, which traded its Fiendsmith engine for Branded. On November 27 8 Axis joined Chapter VI as the 21st deck. It is new, so it has no October list to compare against.",
-    "The result is a collection that is much better at going second without getting any less consistent. The top four didn't move. The biggest climbs were Metalmorph (ten places, to #6), Ryu-Ge Mitsurugi (five), and White Forest and Swordsoul Tenyi (three each). Horus Mitsurugi slipped seven places and Earthbound Resonator eight, though both scored about the same or better: the decks around them improved more, and 8 Axis came in above them at #11. Two decks were updated again on November 30. Runick traded Lightning Storm and Pot of Duality for smoother turns and more interaction; it now sits two places lower, at #17. Swordsoul Tenyi's update swapped Incredible Ecclesia and Pot of Prosperity for an Adventurer engine (Rite of Aramesir), which took it from 6 to 11 one-card starters and from #13 in October to #10."
+    "The result is a collection that is much better at going second without getting any less consistent. The top four didn't move. The biggest climbs were Metalmorph (ten places, to #6), Ryu-Ge Mitsurugi (five), and White Forest and Swordsoul Tenyi (three each). Horus Mitsurugi slipped seven places and Earthbound Resonator eight, though both scored about the same or better: the decks around them improved more, and 8 Axis came in above them at #11. Three decks were updated again on November 30. Horus Mitsurugi traded Super Polymerization and Nibiru for a Fiendsmith engine; it holds #16 but no longer runs a main-deck board breaker. Runick traded Lightning Storm and Pot of Duality for smoother turns and more interaction; it now sits two places lower, at #17. Swordsoul Tenyi's update swapped Incredible Ecclesia and Pot of Prosperity for an Adventurer engine (Rite of Aramesir), which took it from 6 to 11 one-card starters and from #13 in October to #10."
   ],
-  "watch": "Still the soft spots: Lunalight and Radiant Typhoon run the fewest interaction pieces (11), Dinomorphia is only 15% to see a breaker going second, Ryu-Ge Mitsurugi and 8 Axis have the fewest one-card starters (8), and Spright has the highest brick rate (8.4%).",
+  "watch": "Still the soft spots: Horus Mitsurugi runs the fewest interaction pieces (10) and no main-deck board breaker, Lunalight and Radiant Typhoon run 11 interaction pieces, Dinomorphia is only 15% to see a breaker going second, Ryu-Ge Mitsurugi and 8 Axis have the fewest one-card starters (8), and Spright has the highest brick rate (8.4%).",
   "decks": [
     {
       "slug": "white-forest",
@@ -54,20 +54,72 @@
     },
     {
       "slug": "horus-mitsurugi",
-      "summary": "Pot of Prosperity, Terraforming and a Ragged Records make room for Mitsurugi Great Purification, a searchable negate, and two Ghost Ogre. Interaction goes from 11 to 14 pieces.",
+      "summary": "Rebuilt on November 30 around a Fiendsmith engine (two Engraver, Lacrima the Crimson Tears, Fabled Lurrie, Fiendsmith's Tract) plus Effect Veiler and two Ghost Ogre. Super Polymerization, Nibiru, Pot of Prosperity, Terraforming, a Walls and a Ragged Records are out. In the Extra Deck, the Super Polymerization Fusions, Photon Lord and Masquerena become the Fiendsmith Links and Fusions, Chaos Angel and Garunix Eternity.",
       "in": [
         [
           "Ghost Ogre & Snow Rabbit",
           2
         ],
         [
-          "Mitsurugi Great Purification",
+          "Fiendsmith Engraver",
+          2
+        ],
+        [
+          "Lacrima the Crimson Tears",
+          1
+        ],
+        [
+          "Fabled Lurrie",
+          1
+        ],
+        [
+          "Fiendsmith's Tract",
+          1
+        ],
+        [
+          "Effect Veiler",
+          1
+        ],
+        [
+          "Fiendsmith's Requiem",
+          1
+        ],
+        [
+          "Fiendsmith's Sequence",
+          1
+        ],
+        [
+          "Fiendsmith's Lacrima",
+          1
+        ],
+        [
+          "Fiendsmith's Desirae",
+          1
+        ],
+        [
+          "Chaos Angel",
+          1
+        ],
+        [
+          "Garunix Eternity, Hyang of the Fire Kings",
           1
         ]
       ],
       "out": [
         [
+          "Super Polymerization",
+          3
+        ],
+        [
+          "Walls of the Imperial Tomb",
+          1
+        ],
+        [
           "Ragged Records of Rites",
+          1
+        ],
+        [
+          "Nibiru, the Primal Being",
           1
         ],
         [
@@ -76,6 +128,30 @@
         ],
         [
           "Terraforming",
+          1
+        ],
+        [
+          "Number 90: Galaxy-Eyes Photon Lord",
+          1
+        ],
+        [
+          "I:P Masquerena",
+          1
+        ],
+        [
+          "Garura, Wings of Resonant Life",
+          1
+        ],
+        [
+          "Mudragon of the Swamp",
+          1
+        ],
+        [
+          "Starving Venom Fusion Dragon",
+          1
+        ],
+        [
+          "Favorite HERO Flame Wingman",
           1
         ]
       ],

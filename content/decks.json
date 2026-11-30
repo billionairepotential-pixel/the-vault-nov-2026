@@ -26,7 +26,7 @@
           "slug": "horus-mitsurugi",
           "name": "Horus Mitsurugi",
           "style": "Method: Xyz / Ritual",
-          "tagline": "A Horus Level 8 graveyard-revival engine braided into the Mitsurugi DARK Reptile Ritual line, sharing a Rank 8 Xyz toolbox.",
+          "tagline": "A Horus Level 8 graveyard-revival engine braided into the Mitsurugi DARK Reptile Ritual line, with a Fiendsmith engine for an untargetable negate and a shared Rank 8 Xyz toolbox.",
           "keyCards": [
             "Imsety, Glory of Horus",
             "Imsety, Glory of Horus",
@@ -34,7 +34,7 @@
             "Mitsurugi Ritual",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-11"
+          "updated": "2026-11-30"
         },
         {
           "slug": "kashtira-maliss",
