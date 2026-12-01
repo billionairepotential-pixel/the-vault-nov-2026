@@ -4,7 +4,7 @@
   "fromUrl": "https://billionairepotential-pixel.github.io/the-vault/",
   "assessment": [
     "November was an interaction pass, not a rebuild, for most of the collection. Every one of the 20 decks changed, but most swaps trade greedy cards (Pot of Desires and Prosperity, Card Scanner, Upstart Goblin) and Ghost Belle for hand traps and board breakers. The real rebuilds were Synchron, Runick, Gren Maju, Lunalight and Ryu-Ge Mitsurugi, and on November 17 Metalmorph, which traded its Fiendsmith engine for Branded. On November 27 8 Axis joined Chapter VI as the 21st deck. It is new, so it has no October list to compare against.",
-    "The result is a collection that is much better at going second without getting any less consistent. The top four didn't move. The biggest climbs were Metalmorph (ten places, to #6), Ryu-Ge Mitsurugi (five), and White Forest and Swordsoul Tenyi (three each). Horus Mitsurugi slipped seven places and Earthbound Resonator eight, though both scored about the same or better: the decks around them improved more, and 8 Axis came in above them at #11. Three decks were updated again on November 30. Horus Mitsurugi traded Super Polymerization and Nibiru for a Fiendsmith engine; it holds #16 but no longer runs a main-deck board breaker. Runick traded Lightning Storm and Pot of Duality for smoother turns and more interaction; it now sits two places lower, at #17. Swordsoul Tenyi's update swapped Incredible Ecclesia and Pot of Prosperity for an Adventurer engine (Rite of Aramesir), which took it from 6 to 11 one-card starters and from #13 in October to #10."
+    "The result is a collection that is much better at going second without getting any less consistent. The top four didn't move. The biggest climbs were Metalmorph (ten places, to #6), Ryu-Ge Mitsurugi and Runick (four each), and White Forest and Swordsoul Tenyi (three each). Horus Mitsurugi and Earthbound Resonator each slipped eight places, though both scored about the same or better: the decks around them improved more, and 8 Axis came in above them at #12. Three decks were updated again on November 30. Horus Mitsurugi traded Super Polymerization and Nibiru for a Fiendsmith engine; it now sits at #17 and no longer runs a main-deck board breaker. Runick was updated twice: Lightning Storm and Pot of Duality made way for smoother turns and more interaction, then a Super Polymerization package replaced Runick Allure and both Mystical Space Typhoon, which took it from #17 to #11. Swordsoul Tenyi's update swapped Incredible Ecclesia and Pot of Prosperity for an Adventurer engine (Rite of Aramesir), which took it from 6 to 11 one-card starters and from #13 in October to #10."
   ],
   "watch": "Still the soft spots: Horus Mitsurugi runs the fewest interaction pieces (10) and no main-deck board breaker, Lunalight and Radiant Typhoon run 11 interaction pieces, Dinomorphia is only 15% to see a breaker going second, Ryu-Ge Mitsurugi and 8 Axis have the fewest one-card starters (8), and Spright has the highest brick rate (8.4%).",
   "decks": [
@@ -226,11 +226,11 @@
     },
     {
       "slug": "runick-typhoon",
-      "summary": "The biggest swing in going second: Card Scanner and Fonix (which its own Inspector Boarder restricted) are cut for two Mystical Space Typhoon, two Forbidden Droplet and Harpie's Feather Duster. One Day of Peace becomes a second Runick Dispelling and Pot of Duality a third Pot of Desires.",
+      "summary": "The biggest swing in going second. Card Scanner and Fonix (which its own Inspector Boarder restricted) are out, and so are Runick Allure and Pot of Duality. In come two Forbidden Droplet, Harpie's Feather Duster and a Super Polymerization package: three Super Polymerization and Garura, Mudragon, Starving Venom and Flame Wingman in the Extra Deck. One Day of Peace becomes a second Runick Dispelling and Pot of Duality a third Pot of Desires; Enigmaster Packbit, a Geri, a TY-PHON and an S:P Little Knight make room for the Fusions.",
       "in": [
         [
-          "Mystical Space Typhoon",
-          2
+          "Super Polymerization",
+          3
         ],
         [
           "Forbidden Droplet",
@@ -249,7 +249,19 @@
           1
         ],
         [
-          "Munin the Runick Wings",
+          "Garura, Wings of Resonant Life",
+          1
+        ],
+        [
+          "Mudragon of the Swamp",
+          1
+        ],
+        [
+          "Starving Venom Fusion Dragon",
+          1
+        ],
+        [
+          "Favorite HERO Flame Wingman",
           1
         ]
       ],
@@ -271,7 +283,23 @@
           1
         ],
         [
+          "Runick Allure",
+          1
+        ],
+        [
           "Enigmaster Packbit",
+          1
+        ],
+        [
+          "Geri the Runick Fangs",
+          1
+        ],
+        [
+          "Super Starslayer TY-PHON - Sky Crisis",
+          1
+        ],
+        [
+          "S:P Little Knight",
           1
         ]
       ],

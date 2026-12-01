@@ -644,11 +644,6 @@
     "t": "Quick-Play Spell"
    },
    {
-    "q": 1,
-    "n": "Runick Allure",
-    "t": "Continuous Spell"
-   },
-   {
     "q": 2,
     "n": "Runick Fountain",
     "t": "Field Spell"
@@ -680,11 +675,6 @@
    },
    {
     "q": 2,
-    "n": "Mystical Space Typhoon",
-    "t": "Quick-Play Spell"
-   },
-   {
-    "q": 2,
     "n": "Forbidden Droplet",
     "t": "Quick-Play Spell"
    },
@@ -692,6 +682,11 @@
     "q": 1,
     "n": "Harpie's Feather Duster",
     "t": "Normal Spell"
+   },
+   {
+    "q": 3,
+    "n": "Super Polymerization",
+    "t": "Quick-Play Spell"
    }
   ],
   "traps": [],
@@ -707,12 +702,12 @@
     "t": "Fusion"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Geri the Runick Fangs",
     "t": "Fusion"
    },
    {
-    "q": 2,
+    "q": 1,
     "n": "Munin the Runick Wings",
     "t": "Fusion"
    },
@@ -722,14 +717,34 @@
     "t": "Fusion"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Super Starslayer TY-PHON - Sky Crisis",
     "t": "Xyz"
    },
    {
-    "q": 2,
+    "q": 1,
     "n": "S:P Little Knight",
     "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Garura, Wings of Resonant Life",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "Mudragon of the Swamp",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "Starving Venom Fusion Dragon",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "Favorite HERO Flame Wingman",
+    "t": "Fusion"
    }
   ]
  },
