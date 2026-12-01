@@ -604,6 +604,13 @@
   .ps-also button{font-size:0.82rem;color:var(--parchment-dim);}
   @media (max-width:640px){.ps-strip{flex-wrap:wrap;}.ps-seg{flex-basis:30%;}}
   .fx-note a{color:var(--parchment-dim);}
+  .ov-card{font:inherit;color:inherit;text-align:left;cursor:pointer;transition:border-color .2s, transform .2s var(--ease-out, ease);}
+  .ov-card:hover{border-color:var(--gold);transform:translateY(-2px);}
+  .ov-card .ov-go{margin-top:auto;padding-top:6px;font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);}
+  .fx-subhead{font-family:var(--font-mono);font-size:0.66rem;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-top:24px;}
+  .fx-sortrow{margin-top:28px;align-items:center;}
+  .fx-sortrow .fx-subhead{margin-top:0;}
+  .an-section{scroll-margin-top:calc(var(--navh, 64px) + 16px);}
   .era-track{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;counter-reset:era;}
   @media (max-width:1100px){.era-track{grid-template-columns:repeat(3,minmax(0,1fr));}}
   @media (max-width:640px){.era-track{grid-template-columns:1fr;}}
@@ -1671,9 +1678,14 @@ function asset(path){
              [String(htTotal), "Hand-trap copies", topH.q + " of them are " + topH.n + "."]]
       .forEach(function(s){ tz.appendChild(el("div", {class: "stat"}, [text("div", "n", s[0]), text("div", "l", s[1]), text("p", null, s[2])])); });
 
-    /* 1. headline insights */
-    var s0 = el("section", {class: "an-section"});
-    s0.appendChild(text("h3", null, "At a glance"));
+    /* 0. page-wide "At a glance" (tiles filled in at the end, once every section's numbers exist) */
+    var ov = el("section", {class: "an-section", id: "fx-overview"});
+    ov.appendChild(text("h3", null, "At a glance"));
+    ov.appendChild(text("p", "sub", "One tidbit from each section of this page. Pick one to jump to it."));
+    var ovGrid = el("div", {class: "insights ov-grid"}); ov.appendChild(ovGrid); mount.appendChild(ov);
+    function jump(id){ var t = document.getElementById(id); if (t) t.scrollIntoView({behavior: motionOK ? "smooth" : "auto", block: "start"}); }
+
+    /* Type insights (shown at the top of the Monster Types section) */
     var INS = [
       [String(monsterTotal), "Monster cards in the collection", "Main and Extra Deck monsters across all " + N + " decks, spread over " + used.length + " of the " + F.types.length + " monster Types."],
       [byCopies[0].t, "The most-played Type", byCopies[0].q + " copies in " + pl(byCopies[0].decks.length, "deck") + ", ahead of " + byCopies[1].t + " (" + byCopies[1].q + ") and " + byCopies[2].t + " (" + byCopies[2].q + ")."],
@@ -1682,12 +1694,11 @@ function asset(path){
     ];
     var g0 = el("div", {class: "insights"});
     INS.forEach(function(x){ g0.appendChild(el("div", {class: "insight"}, [text("div", "k", x[0]), text("h4", null, x[1]), text("p", null, x[2])])); });
-    s0.appendChild(g0); mount.appendChild(s0);
 
     /* 1b. decks by playstyle (content/playstyles.json) */
     var PS = PLAYSTYLES;
     if (PS){
-      var sp = el("section", {class: "an-section"});
+      var sp = el("section", {class: "an-section", id: "fx-playstyle"});
       sp.appendChild(text("h3", null, "Decks by playstyle"));
       sp.appendChild(text("p", "sub", PS.intro + " Click a deck to open its decklist."));
       var main = {}, also = {};
@@ -1736,7 +1747,7 @@ function asset(path){
     /* 1c. anime eras and archetype debut dates (content/eras.json) */
     var E = ERAS;
     if (E){
-      var se = el("section", {class: "an-section"});
+      var se = el("section", {class: "an-section", id: "fx-eras"});
       se.appendChild(text("h3", null, "Decks through the anime eras"));
       se.appendChild(text("p", "sub", E.intro + " Click a deck to open its decklist."));
       var byEra = {}; E.eras.forEach(function(x){ byEra[x.id] = []; });
@@ -1760,7 +1771,7 @@ function asset(path){
       se.appendChild(text("p", "fx-note", tied + " of the " + N + " decks are built on an archetype from these six series; the rest are archetypes created for the card game itself."));
       mount.appendChild(se);
 
-      var R = E.release, sr = el("section", {class: "an-section"});
+      var R = E.release, sr = el("section", {class: "an-section", id: "fx-debut"});
       sr.appendChild(text("h3", null, "Decks by archetype debut"));
       sr.appendChild(text("p", "sub", R.intro));
       function eraOf(date){
@@ -1795,13 +1806,16 @@ function asset(path){
     }
 
     /* 2. monster Types: all of them, including the ones at zero */
-    var s1 = el("section", {class: "an-section"});
+    var s1 = el("section", {class: "an-section", id: "fx-types"});
     var seg = el("div", {class: "fx-seg", role: "group", "aria-label": "Sort Types"});
     [["count", "Most copies"], ["reach", "Most decks"], ["az", "A–Z"]].forEach(function(o, i){
       var b = el("button", {type: "button", "data-sort": o[0], "aria-pressed": i === 0 ? "true" : "false"}); b.textContent = o[1]; seg.appendChild(b);
     });
-    s1.appendChild(el("div", {class: "fx-head"}, [el("div", null, [text("h3", null, "Monster Types"),
-      text("p", "sub", "Copies of each Type across every Main and Extra Deck. Dashed tiles are Types the collection doesn't use. Pick a Type to see which decks run it.")]), seg]));
+    s1.appendChild(text("h3", null, "Monster Types"));
+    s1.appendChild(text("p", "sub", "Copies of each Type across every Main and Extra Deck. Dashed tiles are Types the collection doesn't use. Pick a Type to see which decks run it."));
+    s1.appendChild(text("h4", "fx-subhead", "At a glance"));
+    s1.appendChild(g0);
+    s1.appendChild(el("div", {class: "fx-head fx-sortrow"}, [text("h4", "fx-subhead", "Every Type"), seg]));
     var tgrid = el("div", {class: "fx-types"}), detail = el("div", {class: "fx-detail", "aria-live": "polite"});
     var maxQ = byCopies[0].q, tiles = {};
     F.types.forEach(function(t){
@@ -1836,7 +1850,7 @@ function asset(path){
     mount.appendChild(s1);
 
     /* 3. each deck's leading Type, grouped */
-    var s2 = el("section", {class: "an-section"});
+    var s2 = el("section", {class: "an-section", id: "fx-lead"});
     s2.appendChild(text("h3", null, "Each deck's leading Type"));
     s2.appendChild(text("p", "sub", "The Type with the most monster copies in each deck, grouped by Type. Ties are shown together. Click a deck to open its decklist."));
     var groups = {}, gOrder = [];
@@ -1862,7 +1876,7 @@ function asset(path){
     s2.appendChild(lead); mount.appendChild(s2);
 
     /* 4. summoning methods */
-    var s3 = el("section", {class: "an-section"});
+    var s3 = el("section", {class: "an-section", id: "fx-methods"});
     s3.appendChild(text("h3", null, "Summoning methods"));
     s3.appendChild(text("p", "sub", "Copies of Fusion, Ritual, Synchro, Xyz, Pendulum and Link monsters across the collection. Fusion, Synchro, Xyz and Link monsters live in the Extra Deck; Ritual and Pendulum monsters in the Main Deck. A Pendulum Ritual monster counts under both."));
     var mg = el("div", {class: "fx-methods"});
@@ -1893,7 +1907,7 @@ function asset(path){
     mount.appendChild(s3);
 
     /* 5. hand-trap staples */
-    var s4 = el("section", {class: "an-section"});
+    var s4 = el("section", {class: "an-section", id: "fx-handtraps"});
     s4.appendChild(text("h3", null, "Hand-trap staples"));
     s4.appendChild(text("p", "sub", "Copies of each common hand trap across the collection, which is also how many you'd need to keep all " + N + " decks built at once. Infinite Impermanence is a Trap Card, counted here because it's played from the hand. Click a card to see which decks run it."));
     var ht = el("div", {class: "fx-ht"}), hmax = topH.q;
@@ -1912,6 +1926,41 @@ function asset(path){
     s4.appendChild(text("p", "fx-note", htTotal + " hand-trap copies in all, an average of " + (htTotal / N).toFixed(1) + " per deck. " + list(mostHT) + (mostHT.length > 1 ? " share the most (" + htMax + " each)" : " runs the most (" + htMax + ")") +
       (noHT.length ? "; " + list(noHT) + " run" + (noHT.length === 1 ? "s" : "") + " none." : ", and every deck runs at least one.")));
     mount.appendChild(s4);
+
+    /* fill the page-wide "At a glance" */
+    var OV = [];
+    if (PS){
+      var psN = PS.styles.map(function(x){ return [x, main[x.id].length]; }).sort(function(a, b){ return b[1] - a[1]; });
+      var psNone = PS.styles.filter(function(x){ return !main[x.id].length; }).map(function(x){ return x.name.split(" /")[0].replace(/ \(.*\)/, ""); });
+      OV.push(["fx-playstyle", "Decks by playstyle", psN[0][0].name, "The most common playstyle",
+        psN[0][1] + " of " + N + " decks, with " + psN[1][0].name + " next (" + psN[1][1] + ")." + (psNone.length ? " No deck plays " + list(psNone) + " as its main plan." : "")]);
+    }
+    if (E){
+      var eN = E.eras.map(function(x){ return [x, byEra[x.id].length]; }), eTop = eN.slice().sort(function(a, b){ return b[1] - a[1]; })[0];
+      var eNone = eN.filter(function(x){ return !x[1]; }).map(function(x){ return x[0].name; });
+      OV.push(["fx-eras", "Decks through the anime eras", tied + " / " + N, "Decks with an anime archetype",
+        eTop[0].name + " leads with " + pl(eTop[1], "deck") + "." + (eNone.length ? " No deck comes from " + list(eNone) + "." : "")]);
+      var yrs = {}; rows.forEach(function(sl){ var y = R.decks[sl][0].date.slice(0, 4); yrs[y] = (yrs[y] || 0) + 1; });
+      var yTop = Object.keys(yrs).sort(function(a, b){ return yrs[b] - yrs[a] || a - b; })[0];
+      var f0 = R.decks[rows[0]][0], fL = R.decks[rows[rows.length - 1]][0];
+      OV.push(["fx-debut", "Decks by archetype debut", f0.date.slice(0, 4), f0.a + " is the oldest archetype",
+        fL.a + " (" + fL.date.slice(0, 4) + ") is the newest, " + (+fL.date.slice(0, 4) - +f0.date.slice(0, 4)) + " years later. " + yTop + " was the busiest year: " + yrs[yTop] + " of the decks' main archetypes debuted then."]);
+    }
+    OV.push(["fx-types", "Monster Types", byCopies[0].t, "The most-played Type",
+      byCopies[0].q + " of the collection's " + monsterTotal + " monster cards. " + used.length + " of " + F.types.length + " Types appear; " + (unused.length ? list(unused.map(function(t){ return t.t; })) + " never " + (unused.length === 1 ? "does" : "do") + "." : "none are missing.")]);
+    var gTop = gOrder[0];
+    OV.push(["fx-lead", "Each deck's leading Type", gTop, "Leads the most decks",
+      "The main Type in " + pl(groups[gTop].length, "deck") + ": " + list(groups[gTop].map(function(x){ return nm(x.d.slug); })) + "."]);
+    var mSorted = F.methods.slice().sort(function(a, b){ return b.q - a.q; }), mLow = mSorted.filter(function(m){ return m.q; }).pop();
+    OV.push(["fx-methods", "Summoning methods", String(topM.q), topM.m + " monsters",
+      "The most-used summoning method, in " + pl(topM.decks.length, "deck") + ". " + mLow.m + " is the rarest, with " + mLow.q + " cop" + (mLow.q === 1 ? "y" : "ies") + "."]);
+    OV.push(["fx-handtraps", "Hand-trap staples", String(htTotal), "Hand-trap copies",
+      topH.n + " alone accounts for " + topH.q + ". That's " + (htTotal / N).toFixed(1) + " per deck on average."]);
+    OV.forEach(function(x){
+      var b = el("button", {type: "button", class: "insight ov-card"}, [text("div", "k", x[2]), text("h4", null, x[3]), text("p", null, x[4]), text("span", "ov-go", x[1] + " →")]);
+      b.addEventListener("click", function(){ jump(x[0]); });
+      ovGrid.appendChild(b);
+    });
   })();
 
   /* ---------- Visual guides ----------
