@@ -220,6 +220,20 @@ def factoids(slugs, decklists, cards):
                            "kind": next((c["t"] for s in slugs for g in decklists[s].values() for c in g if c["n"] == n), "")} for n in HAND_TRAPS],
             "handTrapsByDeck": [[s, ht_by_deck.get(s, 0)] for s in slugs]}
 
+def playstyles(slugs):
+    """content/playstyles.json: playstyle definitions and each deck's main (and optional second) playstyle."""
+    if not os.path.exists(P("content/playstyles.json")): return None
+    ps = load("content/playstyles.json")
+    ids = {s["id"] for s in ps["styles"]}
+    for slug in slugs:
+        a = ps["decks"].get(slug)
+        if not a: warn(f"playstyles: {slug} has no playstyle in content/playstyles.json, so it isn't in the Decks by playstyle section")
+        elif a["style"] not in ids or a.get("also", a["style"]) not in ids:
+            error(f"playstyles: {slug} names an unknown playstyle ({a['style']}/{a.get('also')}); use one of {', '.join(sorted(ids))}")
+    for slug in ps["decks"]:
+        if slug not in slugs: warn(f"playstyles: content/playstyles.json lists {slug}, which isn't a deck on the site")
+    return ps
+
 # ---------------------------------------------------------------- main build
 def build(allow_offline):
     decks = load("content/decks.json"); analysis = load("content/analysis.json")
@@ -382,6 +396,7 @@ def build(allow_offline):
     for key, val in {"COLLECTIONS": js(collections), "DECKLISTS": js({s: decklists[s] for s in slugs}),
                      "YDK": js(dict(sorted(ydk_out.items()))), "NOTES": js(notes), "ANALYSIS": js(page_analysis),
                      "FACTOIDS": js(factoids(slugs, decklists, cards)),
+                     "PLAYSTYLES": js(playstyles(slugs)),
                      "CHANGES": js(load("content/changes.json") if os.path.exists(P("content/changes.json")) else None),
                      "DATA_GUIDES": open(P("data/guides.json"), encoding="utf8").read().strip().replace("</", "<\\/"),
                      "DATA_CARDS": open(P("data/cards.json"), encoding="utf8").read().strip().replace("</", "<\\/")}.items():

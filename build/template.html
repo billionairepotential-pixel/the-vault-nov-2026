@@ -577,6 +577,33 @@
   .fx-ht-row details[open] summary{color:var(--gold-bright);}
   .fx-ht-row details .fx-chips{margin-top:8px;}
   @media (max-width:640px){.fx-ht-row{grid-template-columns:minmax(0,1fr) 2.6em;}.fx-ht-row .bar-track{grid-column:1 / -1;grid-row:2;}.fx-ht-row .dk{grid-column:1 / -1;text-align:left;}}
+  .ps-strip{display:flex;gap:3px;margin-top:20px;border-radius:4px;overflow:hidden;}
+  .ps-seg{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:2px;padding:10px 12px;text-decoration:none;color:var(--ink);background:var(--gold);transition:filter .2s;}
+  .ps-seg:hover{filter:brightness(1.12);}
+  .ps-seg b{font-family:var(--font-display);font-size:1.3rem;line-height:1;}
+  .ps-seg span{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .ps-seg[data-i="1"]{background:var(--gold-bright);} .ps-seg[data-i="2"]{background:#a9884a;} .ps-seg[data-i="3"]{background:#8f7a52;color:var(--parchment);} .ps-seg[data-i="4"]{background:#d9b25e;}
+  .ps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:16px;}
+  .ps-card{border:1px solid var(--line);border-radius:4px;background:var(--ink-card);padding:18px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:calc(var(--navh, 64px) + 16px);}
+  .ps-card.zero{background:transparent;border-style:dashed;}
+  .ps-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px;}
+  .ps-no{font-family:var(--font-mono);font-size:0.7rem;color:var(--parchment-faint);}
+  .ps-head h4{font-size:1.15rem;}
+  .ps-count{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+  .ps-card.zero .ps-count, .ps-card.zero h4{color:var(--parchment-faint);}
+  .ps-def{font-size:0.86rem;color:var(--parchment-dim);line-height:1.6;}
+  .ps-empty{font-size:0.82rem;color:var(--parchment-faint);font-style:italic;}
+  .ps-decks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;}
+  .ps-decks li{padding:9px 0;border-top:1px dashed rgba(51,44,34,0.7);}
+  .ps-decks li button, .ps-also button{font:inherit;font-size:0.92rem;color:var(--parchment);background:none;border:0;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;}
+  .ps-decks li button:hover, .ps-also button:hover{color:var(--gold-bright);text-decoration-color:var(--gold);}
+  .ps-decks small{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--parchment-faint);margin-left:8px;}
+  .ps-decks p{font-size:0.8rem;color:var(--parchment-dim);line-height:1.5;margin-top:3px;}
+  .ps-also{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding-top:8px;border-top:1px solid var(--line);}
+  .ps-also .lbl{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--parchment-faint);}
+  .ps-also button{font-size:0.82rem;color:var(--parchment-dim);}
+  @media (max-width:640px){.ps-strip{flex-wrap:wrap;}.ps-seg{flex-basis:30%;}}
+  .fx-note a{color:var(--parchment-dim);}
   .fx-note{font-size:0.82rem;color:var(--parchment-faint);margin-top:14px;max-width:72ch;line-height:1.6;}
 
   /* ---------- Analysis page ---------- */
@@ -951,7 +978,7 @@
       <button class="back-link" data-nav="home">&larr;&nbsp; All collections</button>
       <span class="chapter-no">Collection factoids</span>
       <h2>The Vault by the numbers</h2>
-      <p>Every monster Type, summoning method and hand trap across all twenty-one decks, counted card by card from the current Main and Extra Deck lists. The counts rebuild themselves whenever a deck list changes.</p>
+      <p>How each of the twenty-one decks plays, plus every monster Type, summoning method and hand trap across the collection, counted card by card from the current Main and Extra Deck lists. The counts rebuild themselves whenever a deck list changes.</p>
       <div class="an-asof" id="fxAsOf"></div>
     </div>
     <div id="factoidsMount"></div>
@@ -1078,6 +1105,7 @@ function asset(path){
   var ANALYSIS = /*@ANALYSIS@*/null;
   var CHANGES = /*@CHANGES@*/null;
   var FACTOIDS = /*@FACTOIDS@*/null;
+  var PLAYSTYLES = /*@PLAYSTYLES@*/null;
   var DECK_INDEX = {};
   var totalDecks = COLLECTIONS.reduce(function(n, c){ return n + c.decks.length; }, 0);
 
@@ -1616,6 +1644,55 @@ function asset(path){
     var g0 = el("div", {class: "insights"});
     INS.forEach(function(x){ g0.appendChild(el("div", {class: "insight"}, [text("div", "k", x[0]), text("h4", null, x[1]), text("p", null, x[2])])); });
     s0.appendChild(g0); mount.appendChild(s0);
+
+    /* 1b. decks by playstyle (content/playstyles.json) */
+    var PS = PLAYSTYLES;
+    if (PS){
+      var sp = el("section", {class: "an-section"});
+      sp.appendChild(text("h3", null, "Decks by playstyle"));
+      sp.appendChild(text("p", "sub", PS.intro + " Click a deck to open its decklist."));
+      var main = {}, also = {};
+      PS.styles.forEach(function(s){ main[s.id] = []; also[s.id] = []; });
+      COLLECTIONS.forEach(function(c){ c.decks.forEach(function(d){
+        var a = PS.decks[d.slug]; if (!a) return;
+        main[a.style].push({slug: d.slug, why: a.why}); if (a.also) also[a.also].push(d.slug);
+      }); });
+      var strip = el("div", {class: "ps-strip", role: "img", "aria-label": PS.styles.filter(function(s){ return main[s.id].length; }).map(function(s){ return s.name + ": " + main[s.id].length; }).join(", ")});
+      PS.styles.forEach(function(s, i){
+        if (!main[s.id].length) return;
+        var seg = el("a", {class: "ps-seg", href: "#ps-" + s.id, "data-i": String(i), title: s.name + ": " + pl(main[s.id].length, "deck")});
+        seg.style.flexGrow = main[s.id].length; seg.appendChild(text("b", null, String(main[s.id].length))); seg.appendChild(text("span", null, s.name));
+        seg.addEventListener("click", function(e){ e.preventDefault(); var t = document.getElementById("ps-" + s.id); if (t) t.scrollIntoView({behavior: motionOK ? "smooth" : "auto", block: "start"}); });
+        strip.appendChild(seg);
+      });
+      sp.appendChild(strip);
+      var pg = el("div", {class: "ps-grid"});
+      PS.styles.forEach(function(s, i){
+        var n = main[s.id].length, card = el("article", {class: "ps-card" + (n ? "" : " zero"), id: "ps-" + s.id, "data-i": String(i)});
+        card.appendChild(el("div", {class: "ps-head"}, [text("span", "ps-no", String(i + 1).padStart(2, "0")), text("h4", null, s.name),
+          text("span", "ps-count", n ? pl(n, "deck") : "None yet")]));
+        card.appendChild(text("p", "ps-def", s.def));
+        if (n){
+          var ul = el("ul", {class: "ps-decks"});
+          main[s.id].forEach(function(x){
+            ul.appendChild(el("li", null, [deckBtn(x.slug), text("small", null, DECK_INDEX[x.slug].collection.title), text("p", null, x.why)]));
+          });
+          card.appendChild(ul);
+        } else card.appendChild(text("p", "ps-empty", "No deck in the collection plays this way" + (also[s.id].length ? " as its main plan." : " yet.")));
+        if (also[s.id].length){
+          var al = el("div", {class: "ps-also"}); al.appendChild(text("span", "lbl", "Also leans this way"));
+          also[s.id].forEach(function(sl){ al.appendChild(deckBtn(sl)); });
+          card.appendChild(al);
+        }
+        pg.appendChild(card);
+      });
+      sp.appendChild(pg);
+      sp.appendChild(el("p", {class: "fx-note"}, [document.createTextNode("Definitions checked against "),
+        el("a", {href: "https://yugipedia.com/wiki/First_Turn_Kill", target: "_blank", rel: "noopener"}, [document.createTextNode("Yugipedia")]),
+        document.createTextNode(" and "), el("a", {href: "https://ygoprodeck.com/article/understanding-deck-types-in-yu-gi-oh-4151", target: "_blank", rel: "noopener"}, [document.createTextNode("YGOPRODeck")]),
+        document.createTextNode(". Placements are judgment calls based on each deck's current list and reference guide.")]));
+      mount.appendChild(sp);
+    }
 
     /* 2. monster Types: all of them, including the ones at zero */
     var s1 = el("section", {class: "an-section"});
