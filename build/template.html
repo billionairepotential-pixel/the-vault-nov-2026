@@ -513,6 +513,72 @@
   .teaser .ydk-link{margin-top:22px;}
   .teaser-list{display:flex;flex-direction:column;gap:2px;}
 
+  /* ---------- Factoids page ---------- */
+  .fx-teaser-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start;}
+  .fx-teaser-grid .stat{border:1px solid var(--line);border-radius:4px;background:var(--ink-card);padding:16px 18px;}
+  .fx-teaser-grid .stat .n{font-size:1.9rem;line-height:1;}
+  .fx-teaser-grid .stat p{font-size:0.82rem;color:var(--parchment-dim);margin-top:8px;line-height:1.5;}
+  .fx-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 20px;flex-wrap:wrap;}
+  .fx-head h3{font-size:1.5rem;}
+  .fx-head .sub{color:var(--parchment-dim);margin-top:8px;max-width:70ch;font-size:0.95rem;}
+  .fx-seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;}
+  .fx-seg button{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;padding:6px 12px;border:0;border-radius:999px;background:none;color:var(--parchment-dim);cursor:pointer;}
+  .fx-seg button[aria-pressed="true"]{background:var(--gold);color:var(--ink);}
+  .fx-types{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:20px;}
+  .fx-type{position:relative;text-align:left;font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:4px;background:var(--ink-card);padding:14px 14px 12px;display:flex;flex-direction:column;gap:4px;overflow:hidden;transition:border-color .2s, transform .2s var(--ease-out, ease);}
+  .fx-type:hover{border-color:var(--gold);transform:translateY(-2px);}
+  .fx-type[aria-pressed="true"]{border-color:var(--gold-bright);box-shadow:0 0 0 1px var(--gold-bright) inset;}
+  .fx-type .nm{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--parchment-dim);}
+  .fx-type .n{font-family:var(--font-display);font-size:1.9rem;line-height:1;color:var(--gold-bright);font-variant-numeric:tabular-nums;}
+  .fx-type .d{font-size:0.74rem;color:var(--parchment-faint);}
+  .fx-type .meter{position:absolute;left:0;bottom:0;height:3px;background:var(--gold);}
+  .fx-type.zero{background:transparent;border-style:dashed;cursor:default;}
+  .fx-type.zero:hover{transform:none;border-color:var(--line);}
+  .fx-type.zero .n{color:var(--parchment-faint);}
+  .fx-type.zero .nm{color:var(--parchment-faint);}
+  .fx-detail{margin-top:14px;border:1px solid var(--line);border-radius:4px;background:var(--ink-raised);padding:16px 18px;}
+  .fx-detail h4{font-size:1.1rem;}
+  .fx-detail h4 small{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--parchment-faint);margin-left:10px;font-weight:400;}
+  .fx-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+  .fx-chips button{font-family:var(--font-body);font-size:0.8rem;color:var(--parchment);background:var(--ink-card);border:1px solid var(--line);border-radius:999px;padding:5px 11px;cursor:pointer;}
+  .fx-chips button b{font-family:var(--font-mono);font-weight:500;color:var(--gold-bright);margin-left:6px;font-size:0.74rem;}
+  .fx-chips button:hover{border-color:var(--gold);}
+  .fx-lead{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:20px;}
+  .fx-group{border:1px solid var(--line);border-radius:4px;background:var(--ink-card);padding:16px 18px;}
+  .fx-group-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:6px;}
+  .fx-group-head h4{font-size:1.15rem;}
+  .fx-group-head span{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+  .fx-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:8px 0;border-bottom:1px dashed rgba(51,44,34,0.7);}
+  .fx-row:last-child{border-bottom:0;}
+  .fx-row button{font:inherit;font-size:0.92rem;color:var(--parchment);background:none;border:0;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;}
+  .fx-row button:hover{color:var(--gold-bright);text-decoration-color:var(--gold);}
+  .fx-row .v{font-family:var(--font-mono);font-size:0.78rem;color:var(--gold-bright);text-align:right;font-variant-numeric:tabular-nums;}
+  .fx-row .bar-track{grid-column:1 / -1;height:6px;}
+  .fx-row small{grid-column:1 / -1;font-size:0.74rem;color:var(--parchment-faint);}
+  .fx-methods{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:20px;}
+  .fx-method{border:1px solid var(--line);border-radius:4px;background:var(--ink-card);padding:16px;display:flex;flex-direction:column;gap:4px;}
+  .fx-method .nm{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--parchment-dim);}
+  .fx-method .n{font-family:var(--font-display);font-size:2.2rem;line-height:1;color:var(--gold-bright);font-variant-numeric:tabular-nums;}
+  .fx-method .d{font-size:0.76rem;color:var(--parchment-faint);line-height:1.45;}
+  table.stats.fx-matrix{min-width:640px;}
+  table.stats.fx-matrix td.z{color:var(--parchment-faint);opacity:0.5;}
+  table.stats.fx-matrix td.top{color:var(--gold-bright);}
+  table.stats.fx-matrix tfoot td{font-family:var(--font-mono);font-size:0.72rem;color:var(--gold);border-bottom:0;background:var(--ink-raised);}
+  table.stats.fx-matrix th:nth-child(2), table.stats.fx-matrix td:nth-child(2){text-align:right;}
+  .fx-ht{display:flex;flex-direction:column;gap:2px;margin-top:20px;}
+  .fx-ht-row{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 3em 5.5em;gap:12px;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(51,44,34,0.7);}
+  .fx-ht-row .nm{font-size:0.92rem;}
+  .fx-ht-row .nm small{display:block;font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--parchment-faint);margin-top:2px;}
+  .fx-ht-row .val{font-family:var(--font-mono);font-size:0.9rem;color:var(--gold-bright);text-align:right;font-variant-numeric:tabular-nums;}
+  .fx-ht-row .dk{font-family:var(--font-mono);font-size:0.68rem;color:var(--parchment-faint);text-align:right;}
+  .fx-ht-row.zero .nm, .fx-ht-row.zero .val{color:var(--parchment-faint);}
+  .fx-ht-row details summary{cursor:pointer;list-style:none;}
+  .fx-ht-row details summary::-webkit-details-marker{display:none;}
+  .fx-ht-row details[open] summary{color:var(--gold-bright);}
+  .fx-ht-row details .fx-chips{margin-top:8px;}
+  @media (max-width:640px){.fx-ht-row{grid-template-columns:minmax(0,1fr) 2.6em;}.fx-ht-row .bar-track{grid-column:1 / -1;grid-row:2;}.fx-ht-row .dk{grid-column:1 / -1;text-align:left;}}
+  .fx-note{font-size:0.82rem;color:var(--parchment-faint);margin-top:14px;max-width:72ch;line-height:1.6;}
+
   /* ---------- Analysis page ---------- */
   .an-section{margin-top:56px;}
   .an-section > h3{font-size:1.5rem;}
@@ -831,6 +897,15 @@
       </div>
       <div class="teaser-list" id="teaserList"></div>
     </div>
+    <div class="teaser fx-teaser">
+      <div>
+        <span class="eyebrow">Collection factoids</span>
+        <h2>Every Type, method and hand trap, counted</h2>
+        <p>Which monster Types the collection leans on, which it has never touched, how each deck summons, and how many copies of each hand trap it takes to keep every deck built at once.</p>
+        <button class="ydk-link" type="button" data-nav="factoids">See the factoids</button>
+      </div>
+      <div class="fx-teaser-grid" id="fxTeaser"></div>
+    </div>
     <div class="home-visits" id="homeVisits" hidden>
       <div class="stat"><div class="n" id="visitCount"></div><div class="l" id="visitLabel">Visits since Oct 2026</div></div>
     </div>
@@ -869,6 +944,17 @@
       <div class="an-asof" id="anAsOf"></div>
     </div>
     <div id="analysisMount"></div>
+  </section>
+
+  <section id="page-factoids" hidden>
+    <div class="chapter-head">
+      <button class="back-link" data-nav="home">&larr;&nbsp; All collections</button>
+      <span class="chapter-no">Collection factoids</span>
+      <h2>The Vault by the numbers</h2>
+      <p>Every monster Type, summoning method and hand trap across all twenty-one decks, counted card by card from the current Main and Extra Deck lists. The counts rebuild themselves whenever a deck list changes.</p>
+      <div class="an-asof" id="fxAsOf"></div>
+    </div>
+    <div id="factoidsMount"></div>
   </section>
 
   <div id="chapterMount"></div>
@@ -991,6 +1077,7 @@ function asset(path){
   /* Collection report: ratings (build/scores.py), exact hand odds (build/hands.py), text (build/analysis_text.py). */
   var ANALYSIS = /*@ANALYSIS@*/null;
   var CHANGES = /*@CHANGES@*/null;
+  var FACTOIDS = /*@FACTOIDS@*/null;
   var DECK_INDEX = {};
   var totalDecks = COLLECTIONS.reduce(function(n, c){ return n + c.decks.length; }, 0);
 
@@ -1004,6 +1091,9 @@ function asset(path){
   var anLink = el("button", {class: "nav-link is-analysis", "data-nav": "analysis"});
   anLink.textContent = "Analysis";
   navLinks.appendChild(anLink);
+  var fxLink = el("button", {class: "nav-link is-analysis", "data-nav": "factoids"});
+  fxLink.textContent = "Factoids";
+  navLinks.appendChild(fxLink);
   // The link row scrolls sideways on narrow screens with its scrollbar hidden; fade whichever edge has more links.
   function navFade(){
     var max = navLinks.scrollWidth - navLinks.clientWidth;
@@ -1477,6 +1567,176 @@ function asset(path){
     s6.appendChild(m); mount.appendChild(s6);
   })();
 
+  /* ---------- Factoids: monster Types, summoning methods, hand traps (counts built from the lists) ---------- */
+  (function renderFactoids(){
+    var F = FACTOIDS, mount = document.getElementById("factoidsMount");
+    if (!F || !mount) return;
+    var N = totalDecks;
+    function nm(s){ return DECK_INDEX[s].deck.name; }
+    function pl(n, w){ return n + " " + w + (n === 1 ? "" : "s"); }
+    function list(a){ return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]; }
+    function deckChips(pairs, unit){
+      var box = el("div", {class: "fx-chips"});
+      pairs.slice().sort(function(a, b){ return b[1] - a[1]; }).forEach(function(p){
+        var b = el("button", {type: "button", "data-deck": p[0], title: "Open " + nm(p[0]) + " decklist"});
+        b.appendChild(document.createTextNode(nm(p[0]))); b.appendChild(text("b", null, "×" + p[1]));
+        box.appendChild(b);
+      });
+      return box;
+    }
+    var listsAsOf = Object.keys(DECK_INDEX).reduce(function(m, s){ var u = DECK_INDEX[s].deck.updated || ""; return u > m ? u : m; }, "");
+    document.getElementById("fxAsOf").textContent = "Counted from the decklists as of " + listsAsOf + " · Main and Extra Deck";
+
+    var used = F.types.filter(function(t){ return t.q > 0; }), unused = F.types.filter(function(t){ return t.q === 0; });
+    var byCopies = used.slice().sort(function(a, b){ return b.q - a.q; });
+    var byReach = used.slice().sort(function(a, b){ return b.decks.length - a.decks.length || b.q - a.q; });
+    var monsterTotal = used.reduce(function(n, t){ return n + t.q; }, 0);
+    var htTotal = F.handTraps.reduce(function(n, h){ return n + h.q; }, 0);
+    var mTotal = F.methods.reduce(function(n, m){ return n + m.q; }, 0);
+    var topM = F.methods.slice().sort(function(a, b){ return b.q - a.q; })[0];
+    var topH = F.handTraps.slice().sort(function(a, b){ return b.q - a.q; })[0];
+
+    /* home teaser */
+    var tz = document.getElementById("fxTeaser");
+    if (tz) [[used.length + " / " + F.types.length, "Monster Types used", unused.length ? (unused.length === 1 ? "Only " + unused[0].t + " never appears." : unused.length + " never appear: " + list(unused.map(function(t){ return t.t; })) + ".") : "Every Type appears at least once."],
+             [String(byCopies[0].q), byCopies[0].t + " copies", "The most-played Type, across " + pl(byCopies[0].decks.length, "deck") + "."],
+             [String(topM.q), topM.m + " monsters", "The most-used summoning method, out of " + mTotal + " method cards."],
+             [String(htTotal), "Hand-trap copies", topH.q + " of them are " + topH.n + "."]]
+      .forEach(function(s){ tz.appendChild(el("div", {class: "stat"}, [text("div", "n", s[0]), text("div", "l", s[1]), text("p", null, s[2])])); });
+
+    /* 1. headline insights */
+    var s0 = el("section", {class: "an-section"});
+    s0.appendChild(text("h3", null, "At a glance"));
+    var INS = [
+      [String(monsterTotal), "Monster cards in the collection", "Main and Extra Deck monsters across all " + N + " decks, spread over " + used.length + " of the " + F.types.length + " monster Types."],
+      [byCopies[0].t, "The most-played Type", byCopies[0].q + " copies in " + pl(byCopies[0].decks.length, "deck") + ", ahead of " + byCopies[1].t + " (" + byCopies[1].q + ") and " + byCopies[2].t + " (" + byCopies[2].q + ")."],
+      [byReach[0].decks.length + " / " + N, byReach[0].t + " is everywhere", byReach[0].t + " shows up in more decks than any other Type" + (byReach[0].decks.length === N ? ": every single one." : ". ") + (byReach[0].decks.length === N ? "" : "Hand traps and generic Extra Deck staples carry it into decks with no " + byReach[0].t + " engine.")],
+      [String(unused.length), unused.length === 1 ? "Type never used" : "Types never used", unused.length ? list(unused.map(function(t){ return t.t; })) + (unused.length === 1 ? " is" : " are") + " the only Type" + (unused.length === 1 ? "" : "s") + " with no card anywhere in the collection." : "Every monster Type appears at least once."]
+    ];
+    var g0 = el("div", {class: "insights"});
+    INS.forEach(function(x){ g0.appendChild(el("div", {class: "insight"}, [text("div", "k", x[0]), text("h4", null, x[1]), text("p", null, x[2])])); });
+    s0.appendChild(g0); mount.appendChild(s0);
+
+    /* 2. monster Types: all of them, including the ones at zero */
+    var s1 = el("section", {class: "an-section"});
+    var seg = el("div", {class: "fx-seg", role: "group", "aria-label": "Sort Types"});
+    [["count", "Most copies"], ["reach", "Most decks"], ["az", "A–Z"]].forEach(function(o, i){
+      var b = el("button", {type: "button", "data-sort": o[0], "aria-pressed": i === 0 ? "true" : "false"}); b.textContent = o[1]; seg.appendChild(b);
+    });
+    s1.appendChild(el("div", {class: "fx-head"}, [el("div", null, [text("h3", null, "Monster Types"),
+      text("p", "sub", "Copies of each Type across every Main and Extra Deck. Dashed tiles are Types the collection doesn't use. Pick a Type to see which decks run it.")]), seg]));
+    var tgrid = el("div", {class: "fx-types"}), detail = el("div", {class: "fx-detail", "aria-live": "polite"});
+    var maxQ = byCopies[0].q, tiles = {};
+    F.types.forEach(function(t){
+      var tile = el("button", {type: "button", class: "fx-type" + (t.q ? "" : " zero"), "aria-pressed": "false"});
+      tile.appendChild(text("span", "nm", t.t)); tile.appendChild(text("span", "n", String(t.q)));
+      tile.appendChild(text("span", "d", t.q ? "in " + pl(t.decks.length, "deck") : "Not in the collection"));
+      var mt = el("i", {class: "meter"}); mt.style.width = (100 * t.q / maxQ) + "%"; tile.appendChild(mt);
+      if (!t.q){ tile.disabled = true; tile.setAttribute("aria-label", t.t + ": not in the collection"); }
+      tile.addEventListener("click", function(){ pick(t); });
+      tiles[t.t] = tile;
+    });
+    function pick(t){
+      Object.keys(tiles).forEach(function(k){ tiles[k].setAttribute("aria-pressed", k === t.t ? "true" : "false"); });
+      detail.innerHTML = "";
+      var h = el("h4"); h.appendChild(document.createTextNode(t.t)); h.appendChild(text("small", null, t.q + " copies · " + pl(t.decks.length, "deck") + " · " + (100 * t.q / monsterTotal).toFixed(1) + "% of all monsters"));
+      detail.appendChild(h); detail.appendChild(deckChips(t.decks));
+    }
+    function order(mode){
+      var a = F.types.slice();
+      if (mode === "count") a.sort(function(x, y){ return y.q - x.q || x.t.localeCompare(y.t); });
+      else if (mode === "reach") a.sort(function(x, y){ return y.decks.length - x.decks.length || y.q - x.q; });
+      a.forEach(function(t){ tgrid.appendChild(tiles[t.t]); });
+    }
+    seg.addEventListener("click", function(e){
+      var b = e.target.closest("[data-sort]"); if (!b) return;
+      seg.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      order(b.getAttribute("data-sort"));
+    });
+    order("count"); pick(byCopies[0]);
+    s1.appendChild(tgrid); s1.appendChild(detail);
+    s1.appendChild(text("p", "fx-note", "Generic cards count toward their own Type: Ash Blossom is a Zombie, Ghost Ogre a Psychic, Effect Veiler a Spellcaster and Nibiru a Rock, and Extra Deck staples such as Super Starslayer TY-PHON and Chaos Angel (Fiend) or I:P Masquerena (Cyberse) add to every deck that runs them. Creator God is OCG-only, so it isn't listed."));
+    mount.appendChild(s1);
+
+    /* 3. each deck's leading Type, grouped */
+    var s2 = el("section", {class: "an-section"});
+    s2.appendChild(text("h3", null, "Each deck's leading Type"));
+    s2.appendChild(text("p", "sub", "The Type with the most monster copies in each deck, grouped by Type. Ties are shown together. Click a deck to open its decklist."));
+    var groups = {}, gOrder = [];
+    F.lead.forEach(function(d){
+      var r = d.ranked, top = r[0][1], tied = r.filter(function(x){ return x[1] === top; }).map(function(x){ return x[0]; });
+      var key = tied.join(" / ");
+      if (!groups[key]){ groups[key] = []; gOrder.push(key); }
+      groups[key].push({d: d, tied: tied, top: top, next: r[tied.length]});
+    });
+    gOrder.sort(function(a, b){ return groups[b].length - groups[a].length || a.localeCompare(b); });
+    var lead = el("div", {class: "fx-lead"});
+    gOrder.forEach(function(key){
+      var box = el("div", {class: "fx-group"});
+      box.appendChild(el("div", {class: "fx-group-head"}, [text("h4", null, key), text("span", null, (key.indexOf(" / ") > -1 ? "Tie · " : "") + "Leads " + pl(groups[key].length, "deck"))]));
+      groups[key].sort(function(a, b){ return b.top / b.d.monsters - a.top / a.d.monsters; }).forEach(function(x){
+        var share = x.top / x.d.monsters;
+        var row = el("div", {class: "fx-row"}, [deckBtn(x.d.slug), text("span", "v", x.top + " / " + x.d.monsters + " · " + Math.round(share * 100) + "%"), bar(Math.round(share * 100), 100),
+          text("small", null, DECK_INDEX[x.d.slug].collection.title + " · " + pl(x.d.types, "Type") + (x.next ? " · next: " + x.next[0] + " (" + x.next[1] + ")" : ""))]);
+        box.appendChild(row);
+      });
+      lead.appendChild(box);
+    });
+    s2.appendChild(lead); mount.appendChild(s2);
+
+    /* 4. summoning methods */
+    var s3 = el("section", {class: "an-section"});
+    s3.appendChild(text("h3", null, "Summoning methods"));
+    s3.appendChild(text("p", "sub", "Copies of Fusion, Ritual, Synchro, Xyz, Pendulum and Link monsters across the collection. Fusion, Synchro, Xyz and Link monsters live in the Extra Deck; Ritual and Pendulum monsters in the Main Deck. A Pendulum Ritual monster counts under both."));
+    var mg = el("div", {class: "fx-methods"});
+    F.methods.slice().sort(function(a, b){ return b.q - a.q; }).forEach(function(m){
+      mg.appendChild(el("div", {class: "fx-method"}, [text("span", "nm", m.m), text("span", "n", String(m.q)),
+        text("span", "d", m.q ? pl(m.cards, "different card") + " · in " + pl(m.decks.length, "deck") : "Not in the collection")]));
+    });
+    s3.appendChild(mg);
+    var DM = {}; F.methods.forEach(function(m){ m.decks.forEach(function(p){ (DM[p[0]] = DM[p[0]] || {})[m.m] = p[1]; }); });
+    var HT = {}; F.handTraps && F.handTrapsByDeck.forEach(function(p){ HT[p[0]] = p[1]; });
+    var mwrap = el("div", {class: "table-wrap"}), mt = el("table", {class: "stats fx-matrix"});
+    var mh = el("tr"); ["Deck"].concat(F.methods.map(function(m){ return m.m; }), ["Hand traps"]).forEach(function(h){ var th = el("th", {scope: "col"}); th.textContent = h; mh.appendChild(th); });
+    var mhd = el("thead"); mhd.appendChild(mh); mt.appendChild(mhd);
+    var mb = el("tbody");
+    COLLECTIONS.forEach(function(c){ c.decks.forEach(function(d){
+      var tr = el("tr"), td0 = el("td", {class: "dk"}); var b = deckBtn(d.slug); b.className = "card-link"; td0.appendChild(b); tr.appendChild(td0);
+      var row = DM[d.slug] || {}, mx = Math.max.apply(null, F.methods.map(function(m){ return row[m.m] || 0; }));
+      F.methods.forEach(function(m){ var v = row[m.m] || 0; tr.appendChild(text("td", v ? (v === mx ? "top" : null) : "z", v ? String(v) : "·")); });
+      tr.appendChild(text("td", HT[d.slug] ? null : "z", HT[d.slug] ? String(HT[d.slug]) : "·"));
+      mb.appendChild(tr);
+    }); });
+    mt.appendChild(mb);
+    var mf = el("tfoot"), ftr = el("tr"); ftr.appendChild(text("td", null, "All " + N + " decks"));
+    F.methods.forEach(function(m){ ftr.appendChild(text("td", null, String(m.q))); }); ftr.appendChild(text("td", null, String(htTotal)));
+    mf.appendChild(ftr); mt.appendChild(mf);
+    mwrap.appendChild(mt); s3.appendChild(mwrap);
+    s3.appendChild(text("p", "fx-note", "Gold marks each deck's most-used method. The last column counts that deck's copies of the hand-trap staples listed below."));
+    mount.appendChild(s3);
+
+    /* 5. hand-trap staples */
+    var s4 = el("section", {class: "an-section"});
+    s4.appendChild(text("h3", null, "Hand-trap staples"));
+    s4.appendChild(text("p", "sub", "Copies of each common hand trap across the collection, which is also how many you'd need to keep all " + N + " decks built at once. Infinite Impermanence is a Trap Card, counted here because it's played from the hand. Click a card to see which decks run it."));
+    var ht = el("div", {class: "fx-ht"}), hmax = topH.q;
+    F.handTraps.slice().sort(function(a, b){ return b.q - a.q; }).forEach(function(h){
+      var nmEl;
+      if (h.q){
+        nmEl = el("details", {class: "nm"}); var sm = el("summary"); sm.appendChild(document.createTextNode(h.n)); sm.appendChild(text("small", null, h.kind || ""));
+        nmEl.appendChild(sm); nmEl.appendChild(deckChips(h.decks));
+      } else { nmEl = el("div", {class: "nm"}, [document.createTextNode(h.n), text("small", null, "Not in the collection")]); }
+      ht.appendChild(el("div", {class: "fx-ht-row" + (h.q ? "" : " zero")}, [nmEl, bar(h.q, hmax), text("span", "val", String(h.q)), text("span", "dk", h.q ? pl(h.decks.length, "deck") : "—")]));
+    });
+    s4.appendChild(ht);
+    var noHT = F.handTrapsByDeck.filter(function(p){ return !p[1]; }).map(function(p){ return nm(p[0]); });
+    var htMax = Math.max.apply(null, F.handTrapsByDeck.map(function(p){ return p[1]; }));
+    var mostHT = F.handTrapsByDeck.filter(function(p){ return p[1] === htMax; }).map(function(p){ return nm(p[0]); });
+    s4.appendChild(text("p", "fx-note", htTotal + " hand-trap copies in all, an average of " + (htTotal / N).toFixed(1) + " per deck. " + list(mostHT) + (mostHT.length > 1 ? " share the most (" + htMax + " each)" : " runs the most (" + htMax + ")") +
+      (noHT.length ? "; " + list(noHT) + " run" + (noHT.length === 1 ? "s" : "") + " none." : ", and every deck runs at least one.")));
+    mount.appendChild(s4);
+  })();
+
   /* ---------- Visual guides ----------
      Slides are built from data/guides.json: for each deck a pitch, game plan, engines (with key cards),
      combo lines, rulings, strengths and weaknesses, plus where every card's picture sits in its sprite sheet. */
@@ -1888,7 +2148,7 @@ function asset(path){
   window.addEventListener("resize", function(){ if (gEl.hidden || !gSlides.length) return; clearTimeout(rT); rT = setTimeout(renderSlide, 120); });
 
   /* ---------- Router ---------- */
-  var validIds = ["home", "analysis"].concat(COLLECTIONS.map(function(c){ return c.id; }));
+  var validIds = ["home", "analysis", "factoids"].concat(COLLECTIONS.map(function(c){ return c.id; }));
   var currentPage = null;
 
   /* ---------- Screen choreography ----------
@@ -1935,6 +2195,7 @@ function asset(path){
     var head = page.querySelector(".chapter-head");
     var m = layer(kids(head), "ly", 0);
     if (id === "analysis"){ layer(kids(document.getElementById("analysisMount")).slice(0, 4), "ly", m); return; }
+    if (id === "factoids"){ layer(kids(document.getElementById("factoidsMount")).slice(0, 3), "ly", m); return; }
     var vh = window.innerHeight, first = 0;
     page.querySelectorAll(".deck-card").forEach(function(card){
       if (card.getBoundingClientRect().top < vh * 0.92 || !cardWatch){ playCard(card, Math.max(1, m - 2) + first); first += 2; }
@@ -2018,6 +2279,7 @@ function asset(path){
     }
     document.getElementById("page-home").hidden = (id !== "home");
     document.getElementById("page-analysis").hidden = (id !== "analysis");
+    document.getElementById("page-factoids").hidden = (id !== "factoids");
     COLLECTIONS.forEach(function(c){
       document.getElementById("page-" + c.id).hidden = (id !== c.id);
     });

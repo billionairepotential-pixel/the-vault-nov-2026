@@ -175,6 +175,51 @@ def breakdown(dl):
     return (f"{pl(n('monsters'), 'Monster')} · {pl(n('spells'), 'Spell')} · {pl(n('traps'), 'Trap')}  /  "
             + " · ".join(f"{cnt[t]} {t}" for t in order))
 
+# ---------------------------------------------------------------- factoids (collection-wide counts)
+# The 25 monster Types printed on TCG cards (Creator God is OCG-only, so it isn't listed).
+MONSTER_TYPES = ["Aqua", "Beast", "Beast-Warrior", "Cyberse", "Dinosaur", "Divine-Beast", "Dragon", "Fairy", "Fiend",
+                 "Fish", "Illusion", "Insect", "Machine", "Plant", "Psychic", "Pyro", "Reptile", "Rock", "Sea Serpent",
+                 "Spellcaster", "Thunder", "Warrior", "Winged Beast", "Wyrm", "Zombie"]
+SUMMON_METHODS = ["Fusion", "Ritual", "Synchro", "Xyz", "Pendulum", "Link"]
+# Common hand-trap staples. Cards at 0 copies still show on the page as "not in the collection".
+HAND_TRAPS = ["Ash Blossom & Joyous Spring", "Infinite Impermanence", "Effect Veiler", "Ghost Ogre & Snow Rabbit",
+              "Nibiru, the Primal Being", "Droll & Lock Bird", "Mulcharmy Fuwalos", "Mulcharmy Purulia",
+              "Ghost Belle & Haunted Mansion", "Ghost Mourner & Moonlit Chill", "Ghost Sister & Spooky Dogwood",
+              "D.D. Crow", "PSY-Framegear Gamma", "Dimension Shifter", "Artifact Lancea"]
+
+def factoids(slugs, decklists, cards):
+    types = {t: {} for t in MONSTER_TYPES}
+    methods = {m: {"decks": {}, "cards": set()} for m in SUMMON_METHODS}
+    traps = {n: {} for n in HAND_TRAPS}
+    lead, ht_by_deck = [], {}
+    for slug in slugs:
+        dl, cd, per = decklists[slug], cards.get(slug, {}), {}
+        for g in ("monsters", "extra"):
+            for c in dl[g]:
+                chips = cd.get(c["n"], {}).get("chips", [])
+                ty = chips[2] if len(chips) > 2 else None
+                if ty not in types:
+                    warn(f"factoids: no monster Type found for {c['n']} ({slug}); it isn't counted in the Type totals"); continue
+                types[ty][slug] = types[ty].get(slug, 0) + c["q"]; per[ty] = per.get(ty, 0) + c["q"]
+                kinds = set(c["t"].replace("Synchro Tuner", "Synchro").split())
+                if any("Pendulum Scale" in x for x in chips): kinds.add("Pendulum")
+                for m in SUMMON_METHODS:
+                    if m in kinds:
+                        methods[m]["decks"][slug] = methods[m]["decks"].get(slug, 0) + c["q"]; methods[m]["cards"].add(c["n"])
+        for g in ("monsters", "spells", "traps"):
+            for c in dl[g]:
+                if c["n"] in traps:
+                    traps[c["n"]][slug] = traps[c["n"]].get(slug, 0) + c["q"]; ht_by_deck[slug] = ht_by_deck.get(slug, 0) + c["q"]
+        ranked = sorted(per.items(), key=lambda kv: (-kv[1], MONSTER_TYPES.index(kv[0])))
+        lead.append({"slug": slug, "monsters": sum(per.values()), "types": len(per), "ranked": [list(x) for x in ranked]})
+    pairs = lambda d: [[s, d[s]] for s in slugs if d.get(s)]
+    return {"types": [{"t": t, "q": sum(types[t].values()), "decks": pairs(types[t])} for t in MONSTER_TYPES],
+            "lead": lead,
+            "methods": [{"m": m, "q": sum(methods[m]["decks"].values()), "cards": len(methods[m]["cards"]), "decks": pairs(methods[m]["decks"])} for m in SUMMON_METHODS],
+            "handTraps": [{"n": n, "q": sum(traps[n].values()), "decks": pairs(traps[n]),
+                           "kind": next((c["t"] for s in slugs for g in decklists[s].values() for c in g if c["n"] == n), "")} for n in HAND_TRAPS],
+            "handTrapsByDeck": [[s, ht_by_deck.get(s, 0)] for s in slugs]}
+
 # ---------------------------------------------------------------- main build
 def build(allow_offline):
     decks = load("content/decks.json"); analysis = load("content/analysis.json")
@@ -336,6 +381,7 @@ def build(allow_offline):
     page = open(P("build/template.html"), encoding="utf8").read()
     for key, val in {"COLLECTIONS": js(collections), "DECKLISTS": js({s: decklists[s] for s in slugs}),
                      "YDK": js(dict(sorted(ydk_out.items()))), "NOTES": js(notes), "ANALYSIS": js(page_analysis),
+                     "FACTOIDS": js(factoids(slugs, decklists, cards)),
                      "CHANGES": js(load("content/changes.json") if os.path.exists(P("content/changes.json")) else None),
                      "DATA_GUIDES": open(P("data/guides.json"), encoding="utf8").read().strip().replace("</", "<\\/"),
                      "DATA_CARDS": open(P("data/cards.json"), encoding="utf8").read().strip().replace("</", "<\\/")}.items():
