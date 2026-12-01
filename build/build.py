@@ -234,6 +234,23 @@ def playstyles(slugs):
         if slug not in slugs: warn(f"playstyles: content/playstyles.json lists {slug}, which isn't a deck on the site")
     return ps
 
+def eras(slugs):
+    """content/eras.json: anime eras with the decks tied to them, and decks by archetype debut date."""
+    if not os.path.exists(P("content/eras.json")): return None
+    e = load("content/eras.json")
+    ids = {x["id"] for x in e["eras"]}
+    for slug, a in e["decks"].items():
+        if slug not in slugs: warn(f"eras: content/eras.json lists {slug}, which isn't a deck on the site")
+        elif a["era"] not in ids: error(f"eras: {slug} names an unknown era ({a['era']}); use one of {', '.join(sorted(ids))}")
+    rel = e["release"]
+    for slug in slugs:
+        if slug not in rel["decks"] and slug not in rel.get("skip", {}):
+            warn(f"eras: {slug} has no archetype debut date in content/eras.json, so it isn't in the release timeline")
+    for slug, arcs in rel["decks"].items():
+        for a in arcs:
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", a.get("date", "")): error(f"eras: {slug}: {a.get('a')} needs a date as YYYY-MM-DD")
+    return e
+
 # ---------------------------------------------------------------- main build
 def build(allow_offline):
     decks = load("content/decks.json"); analysis = load("content/analysis.json")
@@ -397,6 +414,7 @@ def build(allow_offline):
                      "YDK": js(dict(sorted(ydk_out.items()))), "NOTES": js(notes), "ANALYSIS": js(page_analysis),
                      "FACTOIDS": js(factoids(slugs, decklists, cards)),
                      "PLAYSTYLES": js(playstyles(slugs)),
+                     "ERAS": js(eras(slugs)),
                      "CHANGES": js(load("content/changes.json") if os.path.exists(P("content/changes.json")) else None),
                      "DATA_GUIDES": open(P("data/guides.json"), encoding="utf8").read().strip().replace("</", "<\\/"),
                      "DATA_CARDS": open(P("data/cards.json"), encoding="utf8").read().strip().replace("</", "<\\/")}.items():

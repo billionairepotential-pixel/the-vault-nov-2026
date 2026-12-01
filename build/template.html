@@ -604,6 +604,44 @@
   .ps-also button{font-size:0.82rem;color:var(--parchment-dim);}
   @media (max-width:640px){.ps-strip{flex-wrap:wrap;}.ps-seg{flex-basis:30%;}}
   .fx-note a{color:var(--parchment-dim);}
+  .era-track{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;counter-reset:era;}
+  @media (max-width:1100px){.era-track{grid-template-columns:repeat(3,minmax(0,1fr));}}
+  @media (max-width:640px){.era-track{grid-template-columns:1fr;}}
+  .era{position:relative;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:4px;background:var(--ink-card);padding:16px 16px 40px;display:flex;flex-direction:column;gap:10px;min-width:0;}
+  .era.zero{background:transparent;border-style:dashed;border-top:3px solid var(--line);}
+  .era-head{display:flex;flex-direction:column;gap:3px;}
+  .era-yr{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.12em;color:var(--gold);}
+  .era.zero .era-yr{color:var(--parchment-faint);}
+  .era-head h4{font-size:1.3rem;}
+  .era-mech{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--parchment-faint);}
+  .era-def{font-size:0.8rem;color:var(--parchment-dim);line-height:1.55;}
+  .era-cast{font-size:0.76rem;color:var(--parchment-dim);line-height:1.5;border-top:1px solid var(--line);padding-top:8px;}
+  .era-cast .lbl{display:block;font-family:var(--font-mono);font-size:0.56rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--parchment-faint);margin-bottom:3px;}
+  .era .ps-decks li{padding:8px 0;}
+  .era .ps-decks small{display:block;margin:2px 0 0;}
+  .era-n{position:absolute;left:16px;bottom:14px;font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);}
+  .era.zero .era-n{color:var(--parchment-faint);}
+  .rel-line{list-style:none;margin:20px 0 0;padding:0 0 0 0;position:relative;}
+  .rel-line::before{content:"";position:absolute;left:8.6em;top:6px;bottom:6px;width:1px;background:var(--line);}
+  .rel-year{position:relative;padding:18px 0 6px 10em;}
+  .rel-year span{font-family:var(--font-display);font-size:1.5rem;color:var(--gold-bright);}
+  .rel-year::before{content:"";position:absolute;left:calc(8.6em - 5px);top:30px;width:11px;height:11px;border-radius:50%;background:var(--gold);}
+  .rel-item{display:grid;grid-template-columns:8em minmax(0,1fr);gap:0 2em;padding:8px 0;align-items:start;}
+  .rel-date{font-family:var(--font-mono);font-size:0.68rem;color:var(--parchment-faint);text-align:right;padding-top:4px;font-variant-numeric:tabular-nums;}
+  .rel-body{border:1px solid var(--line);border-radius:4px;background:var(--ink-card);padding:12px 14px;display:flex;flex-direction:column;gap:6px;position:relative;}
+  .rel-body::before{content:"";position:absolute;left:calc(-1em - 4px);top:12px;width:7px;height:7px;border-radius:50%;background:var(--ink);border:1px solid var(--gold);}
+  .rel-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;}
+  .rel-top button{font:inherit;font-family:var(--font-display);font-size:1.05rem;color:var(--parchment);background:none;border:0;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;}
+  .rel-top button:hover{color:var(--gold-bright);text-decoration-color:var(--gold);}
+  .rel-era{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);}
+  .rel-lead{font-size:0.84rem;color:var(--parchment-dim);line-height:1.5;}
+  .rel-lead b{color:var(--parchment);font-weight:600;}
+  .rel-chip{font-size:0.78rem;color:var(--parchment-dim);}
+  @media (max-width:640px){
+    .rel-line::before{left:6px;} .rel-year{padding-left:26px;} .rel-year::before{left:1px;}
+    .rel-item{grid-template-columns:1fr;padding-left:26px;gap:4px;} .rel-date{text-align:left;padding-top:0;}
+    .rel-body::before{left:-24px;}
+  }
   .fx-note{font-size:0.82rem;color:var(--parchment-faint);margin-top:14px;max-width:72ch;line-height:1.6;}
 
   /* ---------- Analysis page ---------- */
@@ -978,7 +1016,7 @@
       <button class="back-link" data-nav="home">&larr;&nbsp; All collections</button>
       <span class="chapter-no">Collection factoids</span>
       <h2>The Vault by the numbers</h2>
-      <p>How each of the twenty-one decks plays, plus every monster Type, summoning method and hand trap across the collection, counted card by card from the current Main and Extra Deck lists. The counts rebuild themselves whenever a deck list changes.</p>
+      <p>How each of the twenty-one decks plays, where it sits in Yu-Gi-Oh! history, plus every monster Type, summoning method and hand trap across the collection, counted card by card from the current Main and Extra Deck lists. The counts rebuild themselves whenever a deck list changes.</p>
       <div class="an-asof" id="fxAsOf"></div>
     </div>
     <div id="factoidsMount"></div>
@@ -1106,6 +1144,7 @@ function asset(path){
   var CHANGES = /*@CHANGES@*/null;
   var FACTOIDS = /*@FACTOIDS@*/null;
   var PLAYSTYLES = /*@PLAYSTYLES@*/null;
+  var ERAS = /*@ERAS@*/null;
   var DECK_INDEX = {};
   var totalDecks = COLLECTIONS.reduce(function(n, c){ return n + c.decks.length; }, 0);
 
@@ -1692,6 +1731,67 @@ function asset(path){
         document.createTextNode(" and "), el("a", {href: "https://ygoprodeck.com/article/understanding-deck-types-in-yu-gi-oh-4151", target: "_blank", rel: "noopener"}, [document.createTextNode("YGOPRODeck")]),
         document.createTextNode(". Placements are judgment calls based on each deck's current list and reference guide.")]));
       mount.appendChild(sp);
+    }
+
+    /* 1c. anime eras and archetype debut dates (content/eras.json) */
+    var E = ERAS;
+    if (E){
+      var se = el("section", {class: "an-section"});
+      se.appendChild(text("h3", null, "Decks through the anime eras"));
+      se.appendChild(text("p", "sub", E.intro + " Click a deck to open its decklist."));
+      var byEra = {}; E.eras.forEach(function(x){ byEra[x.id] = []; });
+      COLLECTIONS.forEach(function(c){ c.decks.forEach(function(d){ var a = E.decks[d.slug]; if (a && byEra[a.era]) byEra[a.era].push({slug: d.slug, tie: a.tie}); }); });
+      var track = el("ol", {class: "era-track"});
+      E.eras.forEach(function(x, i){
+        var n = byEra[x.id].length, li = el("li", {class: "era" + (n ? "" : " zero")});
+        li.appendChild(el("div", {class: "era-head"}, [text("span", "era-yr", x.years), text("h4", null, x.name), text("span", "era-mech", x.mech)]));
+        li.appendChild(text("p", "era-def", x.def));
+        li.appendChild(el("p", {class: "era-cast"}, [text("span", "lbl", "In the anime"), document.createTextNode(x.cast)]));
+        if (n){
+          var ul = el("ul", {class: "ps-decks"});
+          byEra[x.id].forEach(function(d){ ul.appendChild(el("li", null, [deckBtn(d.slug), text("small", null, DECK_INDEX[d.slug].collection.title), text("p", null, d.tie)])); });
+          li.appendChild(ul);
+        } else li.appendChild(text("p", "ps-empty", "No deck in the collection comes from this era."));
+        li.appendChild(text("span", "era-n", n ? pl(n, "deck") : "—"));
+        track.appendChild(li);
+      });
+      se.appendChild(track);
+      var tied = Object.keys(E.decks).length;
+      se.appendChild(text("p", "fx-note", tied + " of the " + N + " decks are built on an archetype from these six series; the rest are archetypes created for the card game itself."));
+      mount.appendChild(se);
+
+      var R = E.release, sr = el("section", {class: "an-section"});
+      sr.appendChild(text("h3", null, "Decks by archetype debut"));
+      sr.appendChild(text("p", "sub", R.intro));
+      function eraOf(date){
+        var y = +date.slice(0, 4), hit = null;
+        E.eras.forEach(function(x){ if (y >= x.from && y <= x.to) hit = x; });
+        return hit ? hit.name + " era" : (y > E.eras[E.eras.length - 1].to ? "After VRAINS" : "");
+      }
+      function fmtD(iso){ var m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]; return m[+iso.slice(5, 7) - 1] + " " + (+iso.slice(8, 10)) + ", " + iso.slice(0, 4); }
+      var rows = Object.keys(R.decks).filter(function(s){ return DECK_INDEX[s]; })
+        .sort(function(a, b){ return R.decks[a][0].date < R.decks[b][0].date ? -1 : R.decks[a][0].date > R.decks[b][0].date ? 1 : 0; });
+      var tl = el("ol", {class: "rel-line"}), lastYear = null;
+      rows.forEach(function(s){
+        var arcs = R.decks[s], lead = arcs[0], yr = lead.date.slice(0, 4);
+        if (yr !== lastYear){ tl.appendChild(el("li", {class: "rel-year", "aria-hidden": "true"}, [text("span", null, yr)])); lastYear = yr; }
+        var body = el("div", {class: "rel-body"}, [
+          el("div", {class: "rel-top"}, [deckBtn(s), text("span", "rel-era", eraOf(lead.date))]),
+          el("p", {class: "rel-lead"}, [text("b", null, lead.a), document.createTextNode(" first reached the TCG on " + fmtD(lead.date) + ".")])
+        ]);
+        if (arcs.length > 1){
+          var pr = el("div", {class: "ps-also"}); pr.appendChild(text("span", "lbl", "Also in the deck"));
+          arcs.slice(1).forEach(function(a){ pr.appendChild(text("span", "rel-chip", a.a + " · " + a.date.slice(0, 4))); });
+          body.appendChild(pr);
+        }
+        tl.appendChild(el("li", {class: "rel-item"}, [text("time", "rel-date", fmtD(lead.date)), body]));
+      });
+      sr.appendChild(tl);
+      var sk = Object.keys(R.skip || {}).filter(function(s){ return DECK_INDEX[s]; });
+      if (sk.length) sr.appendChild(text("p", "fx-note", "Not on the timeline: " + sk.map(function(s){ return nm(s) + " (" + R.skip[s].charAt(0).toLowerCase() + R.skip[s].slice(1).replace(/\.$/, "") + ")"; }).join("; ") + "."));
+      var first = rows[0], last = rows[rows.length - 1];
+      if (first) sr.appendChild(text("p", "fx-note", "The collection spans " + (+R.decks[last][0].date.slice(0, 4) - +R.decks[first][0].date.slice(0, 4)) + " years of card releases, from " + R.decks[first][0].a + " (" + R.decks[first][0].date.slice(0, 4) + ") to " + R.decks[last][0].a + " (" + R.decks[last][0].date.slice(0, 4) + ")."));
+      mount.appendChild(sr);
     }
 
     /* 2. monster Types: all of them, including the ones at zero */
