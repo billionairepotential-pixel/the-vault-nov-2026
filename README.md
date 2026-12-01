@@ -29,6 +29,8 @@ If a run fails (a red ✗), the live site is left as it was. The summary says wh
 | Chapter titles, definitions and intros; deck names, labels, taglines, best opening hands | `content/decks.json` |
 | Collection report: ratings, verdicts, hand-odds roles, breaker counts | `content/analysis.json` |
 | Deck notes (engine, combo lines, strengths, weaknesses) | `content/notes.json` |
+| Factoids page: playstyle definitions and which playstyle each deck is filed under | `content/playstyles.json` |
+| Factoids page: the hand-trap staples that get counted | `HAND_TRAPS` near the top of `build/build.py` |
 | Card text in the decklist viewer | `data/cards.json` |
 | "What changed" section on the home page (assessment, per-deck summaries) | `content/changes.json` |
 | Layout, styles and behaviour | `build/template.html` |
