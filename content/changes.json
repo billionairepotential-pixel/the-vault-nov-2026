@@ -4,7 +4,7 @@
   "fromUrl": "https://billionairepotential-pixel.github.io/the-vault/",
   "assessment": [
     "November was an interaction pass, not a rebuild, for most of the collection. Every one of the 20 decks changed, but most swaps trade greedy cards (Pot of Desires and Prosperity, Card Scanner, Upstart Goblin) and Ghost Belle for hand traps and board breakers. The real rebuilds were Synchron, Runick, Gren Maju, Lunalight and Ryu-Ge Mitsurugi, and on November 17 Metalmorph, which traded its Fiendsmith engine for Branded. On November 27 8 Axis joined Chapter VI as the 21st deck. It is new, so it has no October list to compare against.",
-    "The result is a collection that is much better at going second without getting any less consistent. The top four didn't move. The biggest climbs were Metalmorph (ten places, to #6), Ryu-Ge Mitsurugi and Runick (four each), and White Forest and Swordsoul Tenyi (three each). Horus Mitsurugi and Earthbound Resonator each slipped eight places, though both scored about the same or better: the decks around them improved more, and 8 Axis came in above them at #12. Three decks were updated again on November 30. Horus Mitsurugi traded Super Polymerization and Nibiru for a Fiendsmith engine; it now sits at #17 and no longer runs a main-deck board breaker. Runick was updated twice: Lightning Storm and Pot of Duality made way for smoother turns and more interaction, then a Super Polymerization package replaced Runick Allure and both Mystical Space Typhoon, which took it from #17 to #11. Swordsoul Tenyi's update swapped Incredible Ecclesia and Pot of Prosperity for an Adventurer engine (Rite of Aramesir), which took it from 6 to 11 one-card starters and from #13 in October to #10."
+    "The result is a collection that is much better at going second without getting any less consistent. The top four didn't move. The biggest climbs were Metalmorph (ten places, to #6) and Gren Maju (seven, to #10), then Ryu-Ge Mitsurugi, Runick and White Forest (three each). Horus Mitsurugi and Earthbound Resonator each slipped nine places, though both scored about the same or better: the decks around them improved more, and 8 Axis came in above them at #13. Three decks were updated again on November 30. Horus Mitsurugi traded Super Polymerization and Nibiru for a Fiendsmith engine; it now sits at #18 and no longer runs a main-deck board breaker. Runick was updated twice: Lightning Storm and Pot of Duality made way for smoother turns and more interaction, then a Super Polymerization package replaced Runick Allure and both Mystical Space Typhoon, which took it to #12. Swordsoul Tenyi's update swapped Incredible Ecclesia and Pot of Prosperity for an Adventurer engine (Rite of Aramesir), which took it from 6 to 11 one-card starters and from #13 in October to #11. On December 1 Gren Maju was rebuilt again around Eater of Millions, Gameciel and a Link package, which took it from #19 to #10."
   ],
   "watch": "Still the soft spots: Horus Mitsurugi runs the fewest interaction pieces (10) and no main-deck board breaker, Lunalight and Radiant Typhoon run 11 interaction pieces, Dinomorphia is only 15% to see a breaker going second, Ryu-Ge Mitsurugi and 8 Axis have the fewest one-card starters (8), and Spright has the highest brick rate (8.4%).",
   "decks": [
@@ -1386,14 +1386,18 @@
     },
     {
       "slug": "gren-maju",
-      "summary": "Everything its own floodgates switched off is gone: the monster hand traps, Clockwork Night, Decisive Battle of Golgonda and Fallen of Albaz. Three Dimensional Fissure, two Lightning Storm, two Solemn Strike and more Evenly Matched and Infinite Impermanence take it from 7 going-second breakers to 10. The Mirrorjades moved to Metalmorph on November 17.",
+      "summary": "Rebuilt twice. In November everything its own floodgates switched off went: the monster hand traps, Clockwork Night, Decisive Battle of Golgonda and Fallen of Albaz. On December 1 two Necrovalley, Nibiru and the Lightning Storms it had gained made way for Eater of Millions, two Gameciel and Harpie's Feather Duster, and the Fallen of Albaz Fusions for a Link package (I:P Masquerena, Dharc and Accesscode Talker). It now runs 12 monsters, 10 floodgates and 10 going-second breakers.",
       "in": [
         [
           "Dimensional Fissure",
           3
         ],
         [
-          "Lightning Storm",
+          "Eater of Millions",
+          2
+        ],
+        [
+          "Gameciel, the Sea Turtle Kaiju",
           2
         ],
         [
@@ -1409,19 +1413,31 @@
           2
         ],
         [
+          "Harpie's Feather Duster",
+          1
+        ],
+        [
           "Favorite HERO Flame Wingman",
           1
         ],
         [
           "Khaos Starsource Dragon",
           1
+        ],
+        [
+          "Accesscode Talker",
+          1
+        ],
+        [
+          "I:P Masquerena",
+          1
+        ],
+        [
+          "Dharc the Dark Charmer, Gloomy",
+          1
         ]
       ],
       "out": [
-        [
-          "Mirrorjade the Iceblade Dragon",
-          2
-        ],
         [
           "Clockwork Night",
           3
@@ -1433,6 +1449,18 @@
         [
           "Decisive Battle of Golgonda",
           2
+        ],
+        [
+          "Necrovalley",
+          2
+        ],
+        [
+          "Mirrorjade the Iceblade Dragon",
+          2
+        ],
+        [
+          "Nibiru, the Primal Being",
+          1
         ],
         [
           "Fallen of Albaz",
@@ -1448,6 +1476,18 @@
         ],
         [
           "Ash Blossom & Joyous Spring",
+          1
+        ],
+        [
+          "Brigrand the Glory Dragon",
+          1
+        ],
+        [
+          "Titaniklad the Ash Dragon",
+          1
+        ],
+        [
+          "Alba-Lenatus the Abyss Dragon",
           1
         ]
       ],

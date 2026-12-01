@@ -3515,11 +3515,6 @@
     "t": "Effect"
    },
    {
-    "q": 1,
-    "n": "Nibiru, the Primal Being",
-    "t": "Effect"
-   },
-   {
     "q": 2,
     "n": "Gizmek Orochi, the Serpentron Sky Slasher",
     "t": "Effect"
@@ -3527,6 +3522,16 @@
    {
     "q": 3,
     "n": "Inspector Boarder",
+    "t": "Effect"
+   },
+   {
+    "q": 2,
+    "n": "Eater of Millions",
+    "t": "Effect"
+   },
+   {
+    "q": 2,
+    "n": "Gameciel, the Sea Turtle Kaiju",
     "t": "Effect"
    }
   ],
@@ -3562,7 +3567,7 @@
     "t": "Quick-Play Spell"
    },
    {
-    "q": 3,
+    "q": 1,
     "n": "Necrovalley",
     "t": "Field Spell"
    },
@@ -3572,8 +3577,8 @@
     "t": "Continuous Spell"
    },
    {
-    "q": 2,
-    "n": "Lightning Storm",
+    "q": 1,
+    "n": "Harpie's Feather Duster",
     "t": "Normal Spell"
    }
   ],
@@ -3627,16 +3632,6 @@
    },
    {
     "q": 1,
-    "n": "Titaniklad the Ash Dragon",
-    "t": "Fusion"
-   },
-   {
-    "q": 1,
-    "n": "Alba-Lenatus the Abyss Dragon",
-    "t": "Fusion"
-   },
-   {
-    "q": 1,
     "n": "World Chalice Guardragon Almarduke",
     "t": "Fusion"
    },
@@ -3672,13 +3667,23 @@
    },
    {
     "q": 1,
-    "n": "Brigrand the Glory Dragon",
+    "n": "Khaos Starsource Dragon",
     "t": "Fusion"
    },
    {
     "q": 1,
-    "n": "Khaos Starsource Dragon",
-    "t": "Fusion"
+    "n": "Accesscode Talker",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "I:P Masquerena",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Dharc the Dark Charmer, Gloomy",
+    "t": "Link"
    }
   ]
  },
